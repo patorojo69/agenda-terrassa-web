@@ -1,29 +1,5 @@
 [
   {
-    "titulo": "Ahora los suegros son ellos",
-    "categoria": "Cine",
-    "fecha": "07/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 21:45, 22:30. Este noviembre, el icono de la comedia y ganador de un Emmy, Ben Stiller, y el dos veces ganador del Oscar©, Robert de Niro, vuelven a reunirse, junto a la ganadora del Grammy y nominada al Oscar©, Ariana Grande, en \"Ahora los suegros son ellos\", la nueva entrega del la exitosa franquicia \"Los padres de ella\". Escrita y dirigida por John Hamburg, quien también co-escribió tres películas anteriores de \"Los padres de ella\", \"Ahora los suegros son ellos\" ha sido producida por la nominada al Oscar©, Jane Rosenthal y Robert De Niro para Tribeca Productions; y por Ben Stiller y el ganador al Oscar©, John Lesher para Red Hour Films.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/ahora-los-suegros-son-ellos/HO00003932/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/78647937-8c97-4e60-b65f-7ead8e82a9cb/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-661b75e34242be43349c.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Burundanga",
-    "categoria": "Cine",
-    "fecha": "07/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 21:55. Berta descubre que está embarazada y no sabe qué hacer, porque duda del amor de su pareja, Manel. Aconsejada por su amiga Sílvia, decide administrarle burundanga, la “droga de la verdad”. Cuando le hace efecto, Manel confirma que está enamorado de ella, pero también confiesa algo mucho más inesperado: forma parte de un comando etarra.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/burundanga/HO00003941/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/450a4e76-b2eb-4770-9b58-4f059736da28/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-9401863c46cdfd5e2c62.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Charla sobre enfermedades neurodegenerativas y neuromusculares",
     "categoria": "Cultura/Patrimonio",
     "fecha": "07/12/2026",
@@ -33,42 +9,6 @@
     "fuente_url": "https://www.planomato.com/es/terrassa/p/charla-enfermedades-neurodegenerativas-neuromusculares-terrassa",
     "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fvenues%2F29669a88-3772-41ce-9b0a-81bf063e07f3_20261205_042010.jpg&w=1536&q=60",
     "imagen": "disenos/imagenes/fuente-2739564361525a7299cf.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Club Kid",
-    "categoria": "Cine",
-    "fecha": "07/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 22:30. Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/club-kid/HO00003943/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/6ab6426f-f5d5-4302-8719-460537304953/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-b977e0ba9c7335676574.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Desposados",
-    "categoria": "Cine",
-    "fecha": "07/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 22:20. Años después de pasar por el altar, tres parejas reciben una noticia inesperada: sus bodas nunca tuvieron validez legal. De pronto, aquello que parecía definitivo deja de serlo. Entre cuestionamientos, tentaciones, reencuentros y nuevas posibilidades, DESPOSADOS explora con humor y sensibilidad los vínculos que nos unen y la complejidad de las relaciones cuando el destino ofrece una inesperada segunda oportunidad.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/desposados/HO00003989/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/1d680b02-8dd6-4d40-9b04-fc7db08cdc7b/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-525f54c52c37425ea0ee.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Dune Parte 2",
-    "categoria": "Cine",
-    "fecha": "07/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 21:15. Dune Parte Dos, explorará el mítico viaje de Paul Atreides mientras se une a Chani y a los Fremen en un camino de venganza contra los conspiradores que destruyeron a su familia. Ante la disyuntiva de elegir entre el amor de su vida y el destino del universo conocido, se esfuerza por evitar un futuro terrible que sólo él puede prever.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/dune-parte-2/HO00003888/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/a417079c-3035-4116-8a41-cd3d421658fa/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-699736f483b248430adf.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -86,7 +26,7 @@
   },
   {
     "titulo": "El director",
-    "categoria": "Cultura/Patrimonio",
+    "categoria": "Cine",
     "fecha": "07/12/2026",
     "lugar": "Terrassa",
     "descripcion": "Proyección de la película 'El director' en Cinema Catalunya de Terrassa, con sesiones a las 17:00 y 21:30.",
@@ -107,138 +47,6 @@
     "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fgenerated_images%2Ftmpwg9d8_pv.jpg&w=1536&q=60",
     "fecha_fin": "08/01/2027",
     "imagen": "disenos/imagenes/fuente-9ecaa27ccb282c64009c.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Fatherland",
-    "categoria": "Cine",
-    "fecha": "07/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 21:25. FATHERLAND se centra en la relación entre el escritor ganador del Premio Nobel Thomas Mann y su hija Erika, actriz, escritora y piloto de rallies. En el verano de 1949 en plena Guerra Fría, padre e hija emprenden un viaje emocional y desafiante en un Buick negro a través de una Alemania en ruinas, desde la Fráncfort dominada por Estados Unidos hasta la Weimar controlada por la Unión Soviética. Tras dieciséis años de exilio en Estados Unidos, Thomas Mann debe enfrentarse no solo a una patria dividida, sino también a una profunda fractura dentro de su propia familia. Con «FATHERLAND», Pawlikowski retoma el hilo donde lo dejó con sus galardonadas «Ida» y «Cold War», explorando ",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/fatherland/HO00003991/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/bb373889-aeb8-4c3c-b472-0414214dd49b/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-08ca738eb6af259484d5.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Hechizo: Bienvenidos a Hexe",
-    "categoria": "Cine",
-    "fecha": "07/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 20:45. Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/hechizo-bienvenidos-a-hexe/HO00003803/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/c5b17519-00c7-449a-98e4-c1e005181889/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-76b3f6d11dd550905938.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "I Want Your Sex",
-    "categoria": "Cine",
-    "fecha": "07/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 22:05. Cuando el joven Elliot (Cooper Hoffman) consigue trabajo con la provocadora artista Erika Tracy (Olivia Wilde), sus fantasías se hacen realidad en el momento en que ella lo invita a convertirse en su musa sexual. Pero pronto Elliot se siente abrumado al ser arrastrado por Erika a un mundo de sexo, obsesión, poder y traición.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/i-want-your-sex/HO00003942/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/bd9737f7-d890-46b6-b669-018b8a88e71e/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-92c2f849f097e3ae0fbe.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "La Bola Negra",
-    "categoria": "Cine",
-    "fecha": "07/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 21:40. 'La bola negra’ narra las vidas interconectadas de tres hombres en tres épocas distintas. Tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia; y una de las últimas obras, inacabada, de Federico García Lorca",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/la-bola-negra/HO00003633/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/deffa2d3-d4ca-4ee5-83ad-5814015e8185/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-d1d7d96cea1d64287930.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Los juegos del hambre: Amanecer en la cosecha",
-    "categoria": "Cine",
-    "fecha": "07/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 21:00, 21:30, 22:00. En Los Juegos Del Hambre: Amanecer En La Cosecha volveremos al mundo de Panem 24 años antes de los acontecimientos de la primera película, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, también denominados como el Segundo Vasallaje de los Veinticinco.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha/HO00003802/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/feb69afc-8d76-4c12-9657-0027d154157b/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-85d331708ad0ce738c07.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Noche de paz 2",
-    "categoria": "Cine",
-    "fecha": "07/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 22:10. Si te has portado bien, Papá Noel te traerá regalos, pero si has sido malo, traerá justicia. David Harbour vuelve a encarnar a Santa Claus en un trepidante nuevo capítulo del pandemonio navideño de la productora 87North, la fuerza impulsora detrás de Bullet Train, John Wick, El especialista, Atómica y la franquicia Nadie, otra vez en manos del director de acción Tommy Wirkola. En la descarnada sensación navideña de 2022, Noche de paz, un Santa Claus amargado, armado con técnicas de combate letales, se enfrentaba a un grupo de mercenarios para rescatar a una niña y a su familia. Ahora, el no tan simpático Papá Noel vuelve a enfundarse su traje para medirse con un despiadado g",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/noche-de-paz-2/HO00003988/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/554f82d7-c76c-4c84-a7ec-143f8fd4f546/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-4ca116a09703559e4c38.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Oro sin ley",
-    "categoria": "Cine",
-    "fecha": "07/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 21:50. Oregón, 1933. Samuel Murphy (Ethan Hawke) es separado de su hija y enviado a un campo de trabajo. Un día, el alcaide Clancy (Russell Crowe) le ofrece la posibilidad de liberarlo si consigue pasar oro de contrabando a través de una peligrosa senda salvaje. ¿Hasta dónde será capaz de llegar Murphy por reencontrarse con su querida hija?",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/oro-sin-ley/HO00003966/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/1eab8148-7ee9-4b4b-9a29-f2b4fc6beb64/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-4fdaa616b06ae6a63ef0.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "PRIMAVERA",
-    "categoria": "Cine",
-    "fecha": "07/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 21:35. Venecia, siglo XVIII. Cecilia es una virtuosa del violín de 20 años que permanece confinada en el Hospicio de la Pietà. Su única escapatoria parece ser el matrimonio. Sin embargo, su vida cambia cuando Antonio Vivaldi, un compositor brillante y ambicioso, llega como nuevo profesor de violín. Bajo su tutela y a través de su música, Cecilia encuentra la fuerza para desafiar el destino que antes parecía inevitable.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/primavera/HO00003979/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/4fb79312-5829-4c01-ae4d-1b92e6b2b2d9/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-fdb48cfe043cd1fddb0e.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "SCROOGE Y LOS FANTASMAS DE LA NAVIDAD",
-    "categoria": "Cine",
-    "fecha": "07/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 22:20. Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/scrooge-y-los-fantasmas-de-la-navidad/HO00003892/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/0f5fb7d2-d465-44ea-844b-4c9984427513/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-684619f8e120db053e45.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Spider-Man: Brand New Day (re)",
-    "categoria": "Cine",
-    "fecha": "07/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 22:00. Tras el gran éxito global de Spider-Man: No Way Home, Spider-Man: Brand New Day marca una etapa completamente nueva para Peter Parker y Spider-Man. Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una sorprendente evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo patrón de ",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/spider-man-brand-new-day-re/HO00003980/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/ffb7c620-9f8b-48a5-b9c2-c483150d1351/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-1dc79c580335c9511e03.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Trinidad",
-    "categoria": "Cine",
-    "fecha": "07/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 21:50. A finales del siglo XIX una joven española llamada Trinidad (Gabriela Andrada) llega al Salvaje Oeste acompañada de su madre (Paz Vega) y de su hermana (Sofía Allepuz) huyendo de la justicia que la persigue en su país. Desafiando los roles que la sociedad de la época impone a las mujeres, Trinidad descubre su innata habilidad con las armas, un talento que le permite sostener a su familia, pero que también la convierte en blanco de prejuicios y enemigos, entre los que se encuentran la viuda Bronson (Karla Sofía Gascón). Cuando la joven pistolera es acusada injustamente de un crimen que no ha cometido, se verá obligada a convertirse en una fugitiva, liderando una banda de deli",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/trinidad/HO00003992/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/493fc824-b4db-4858-b6f4-c55d88acb849/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-f59467cceeca17e26612.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -280,294 +88,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Ahora los suegros son ellos",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 12:05, 16:35, 17:20, 19:10, 20:15, 21:45, 22:30. Este noviembre, el icono de la comedia y ganador de un Emmy, Ben Stiller, y el dos veces ganador del Oscar©, Robert de Niro, vuelven a reunirse, junto a la ganadora del Grammy y nominada al Oscar©, Ariana Grande, en \"Ahora los suegros son ellos\", la nueva entrega del la exitosa franquicia \"Los padres de ella\". Escrita y dirigida por John Hamburg, quien también co-escribió tres películas anteriores de \"Los padres de ella\", \"Ahora los suegros son ellos\" ha sido producida por la nominada al Oscar©, Jane Rosenthal y Robert De Niro para Tribeca Productions; y por Ben Stiller y el ganador al Oscar©, John Lesher para Red Hour Films.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/ahora-los-suegros-son-ellos/HO00003932/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/78647937-8c97-4e60-b65f-7ead8e82a9cb/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-661b75e34242be43349c.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Burundanga",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 11:50, 16:20, 18:30, 21:55. Berta descubre que está embarazada y no sabe qué hacer, porque duda del amor de su pareja, Manel. Aconsejada por su amiga Sílvia, decide administrarle burundanga, la “droga de la verdad”. Cuando le hace efecto, Manel confirma que está enamorado de ella, pero también confiesa algo mucho más inesperado: forma parte de un comando etarra.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/burundanga/HO00003941/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/450a4e76-b2eb-4770-9b58-4f059736da28/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-9401863c46cdfd5e2c62.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Club Kid",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 12:05, 17:05, 19:45, 22:25. Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/club-kid/HO00003943/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/6ab6426f-f5d5-4302-8719-460537304953/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-b977e0ba9c7335676574.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Desposados",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 12:35, 15:55, 18:05, 20:10, 22:20. Años después de pasar por el altar, tres parejas reciben una noticia inesperada: sus bodas nunca tuvieron validez legal. De pronto, aquello que parecía definitivo deja de serlo. Entre cuestionamientos, tentaciones, reencuentros y nuevas posibilidades, DESPOSADOS explora con humor y sensibilidad los vínculos que nos unen y la complejidad de las relaciones cuando el destino ofrece una inesperada segunda oportunidad.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/desposados/HO00003989/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/1d680b02-8dd6-4d40-9b04-fc7db08cdc7b/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-525f54c52c37425ea0ee.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Dune Parte 1",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 17:30. \"Dune\", el viaje de un héroe mítico que soporta una enorme carga emocional, cuenta la historia de Paul Atreides, un joven brillante que ha nacido con un destino más grande que él mismo. En esta epopeya, deberá viajar al planeta más peligroso del universo para asegurar el futuro de su familia y de su gente. Mientras las fuerzas del mal se enfrentan para hacerse con uno de los recursos más excepcionales del planeta, que tiene el poder de desbloquear todo el potencial de la humanidad, solo los que logren dominar sus miedos podrán sobrevivir.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/dune-parte-1/HO00003887/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/0519a39a-6f3e-4f3e-bc41-f588e9f75e69/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-0eb8cd2fa45c04443b30.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Dune Parte 2",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 21:15. Dune Parte Dos, explorará el mítico viaje de Paul Atreides mientras se une a Chani y a los Fremen en un camino de venganza contra los conspiradores que destruyeron a su familia. Ante la disyuntiva de elegir entre el amor de su vida y el destino del universo conocido, se esfuerza por evitar un futuro terrible que sólo él puede prever.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/dune-parte-2/HO00003888/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/a417079c-3035-4116-8a41-cd3d421658fa/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-699736f483b248430adf.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "El Director",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 16:10. Tras más de dos décadas cubriendo guerras y conflictos, el corresponsal David Jiménez es nombrado director de uno de los principales diarios del país. Su defensa de un periodismo riguroso choca desde el principio con los intereses ocultos del diario, protegidos por Cardenal, el editor. Pronto, la capacidad de David al frente de la redacción será puesta a prueba.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/el-director/HO00003927/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/c7cc9d63-9f01-4301-bb0f-d23f66601134/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-38ed400be5b29f1a746f.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "El gato con sombrero",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 11:40, 15:40. Siguiendo la maravillosa y caprichosa tradición del Dr. Seuss, El gato con sombrero llega a la gran pantalla en su debut cinematográfico animado. Haciendo lo que mejor sabe hacer, contagia su alegría a los niños. Nuestro héroe se enfrenta a su misión más difícil hasta la fecha: animar a Gabby y Sebastian, dos hermanos que están atravesando dificultades después de mudarse a una nueva ciudad.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/el-gato-con-sombrero/HO00003845/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/c14539f1-497c-4dec-99ff-ffbb8e869f5d/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-da2eccc73e6310019b45.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "En el corazón de la bestia",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 15:30. Tras sobrevivir a un brutal accidente aéreo, un oficial de Fuerzas Especiales y su perro de combate quedan atrapados en el corazón indomable de Alaska. Frente a una naturaleza implacable, ambos deberán luchar al límite por sobrevivir. Dirigida por David Ayer, EN EL CORAZÓN DE LA BESTIA es un intenso y emocionante thriller de aventuras sobre lealtad, coraje y el vínculo inquebrantable entre un soldado y su compañero más fiel en su mayor desafío.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/en-el-corazon-de-la-bestia/HO00003689/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/54ee3d12-af5d-4824-8e1b-c0c0db15cd29/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-97e67e8b271cce6a7e29.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Fatherland",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 17:15, 19:20, 21:25. FATHERLAND se centra en la relación entre el escritor ganador del Premio Nobel Thomas Mann y su hija Erika, actriz, escritora y piloto de rallies. En el verano de 1949 en plena Guerra Fría, padre e hija emprenden un viaje emocional y desafiante en un Buick negro a través de una Alemania en ruinas, desde la Fráncfort dominada por Estados Unidos hasta la Weimar controlada por la Unión Soviética. Tras dieciséis años de exilio en Estados Unidos, Thomas Mann debe enfrentarse no solo a una patria dividida, sino también a una profunda fractura dentro de su propia familia. Con «FATHERLAND», Pawlikowski retoma el hilo donde lo dejó con sus galardonadas «Ida» y «Cold War",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/fatherland/HO00003991/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/bb373889-aeb8-4c3c-b472-0414214dd49b/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-08ca738eb6af259484d5.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Hechizo: Bienvenidos a Hexe",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 11:40, 15:45, 16:45, 17:45, 18:20, 19:20, 20:45. Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/hechizo-bienvenidos-a-hexe/HO00003803/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/c5b17519-00c7-449a-98e4-c1e005181889/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-76b3f6d11dd550905938.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "I Want Your Sex",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 19:50, 22:05. Cuando el joven Elliot (Cooper Hoffman) consigue trabajo con la provocadora artista Erika Tracy (Olivia Wilde), sus fantasías se hacen realidad en el momento en que ella lo invita a convertirse en su musa sexual. Pero pronto Elliot se siente abrumado al ser arrastrado por Erika a un mundo de sexo, obsesión, poder y traición.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/i-want-your-sex/HO00003942/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/bd9737f7-d890-46b6-b669-018b8a88e71e/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-92c2f849f097e3ae0fbe.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "La Bola Negra",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 11:45, 18:20, 21:40. 'La bola negra’ narra las vidas interconectadas de tres hombres en tres épocas distintas. Tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia; y una de las últimas obras, inacabada, de Federico García Lorca",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/la-bola-negra/HO00003633/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/deffa2d3-d4ca-4ee5-83ad-5814015e8185/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-d1d7d96cea1d64287930.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Las nuevas desventuras de Cliff Booth",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 12:15, 19:00. Ambientada en 1977, la película sigue a Cliff Booth, un excascadista convertido en solucionador de problemas de los estudios de Hollywood. Operando en las sombras, Booth maneja los secretos más oscuros de la industria, desde escándalos hasta chantajes, y muestra una cara más cruda de la era dorada de Hollywood.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/las-nuevas-desventuras-de-cliff-booth/HO00003930/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f5e5bc91-1ef6-4e61-9990-0dd6ab04dadb/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-05e4ada780caadb8260a.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Los juegos del hambre: Amanecer en la cosecha",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 12:00, 15:40, 17:00, 18:00, 20:30, 21:00, 21:30, 22:00. En Los Juegos Del Hambre: Amanecer En La Cosecha volveremos al mundo de Panem 24 años antes de los acontecimientos de la primera película, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, también denominados como el Segundo Vasallaje de los Veinticinco.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha/HO00003802/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/feb69afc-8d76-4c12-9657-0027d154157b/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-85d331708ad0ce738c07.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Momonsters. Película de Navidad",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 11:45, 16:00. ¡Los Momonsters van a conocer a Papá Noel! Pero su viaje a Laponia se complica cuando una avería despierta a nuevos Momonsters malos de ojos rojos dispuestos a acabar con la Navidad. Los Momonsters malos secuestran a Papá Noel y la Profe, así que Haha, Hehe, Hihi, Hoho y Huhu deberán encontrar el Primer Árbol de Navidad para poder salvarlos a ellos y a la Navidad. Una aventura entre bosques nevados en la que la amistad, la generosidad y el valor de ayudarse serán su mayor fuerza.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/momonsters-pelicula-de-navidad/HO00003990/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f9d18044-700e-4e36-8390-5b7b61efb661/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-728f48cc73fe695dc19c.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Noche de paz 2",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 16:55, 19:30, 22:10. Si te has portado bien, Papá Noel te traerá regalos, pero si has sido malo, traerá justicia. David Harbour vuelve a encarnar a Santa Claus en un trepidante nuevo capítulo del pandemonio navideño de la productora 87North, la fuerza impulsora detrás de Bullet Train, John Wick, El especialista, Atómica y la franquicia Nadie, otra vez en manos del director de acción Tommy Wirkola. En la descarnada sensación navideña de 2022, Noche de paz, un Santa Claus amargado, armado con técnicas de combate letales, se enfrentaba a un grupo de mercenarios para rescatar a una niña y a su familia. Ahora, el no tan simpático Papá Noel vuelve a enfundarse su traje para medirse con u",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/noche-de-paz-2/HO00003988/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/554f82d7-c76c-4c84-a7ec-143f8fd4f546/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-4ca116a09703559e4c38.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Oro sin ley",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 21:50. Oregón, 1933. Samuel Murphy (Ethan Hawke) es separado de su hija y enviado a un campo de trabajo. Un día, el alcaide Clancy (Russell Crowe) le ofrece la posibilidad de liberarlo si consigue pasar oro de contrabando a través de una peligrosa senda salvaje. ¿Hasta dónde será capaz de llegar Murphy por reencontrarse con su querida hija?",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/oro-sin-ley/HO00003966/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/1eab8148-7ee9-4b4b-9a29-f2b4fc6beb64/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-4fdaa616b06ae6a63ef0.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "PESADILLA ANTES DE NAVIDAD DE TIM BURTON",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 17:40. Jack Skellington, el Rey de Halloween, queda deslumbrado al descubrir la Navidad y se propone perfeccionarla. Pero su idea de la fiesta choca por completo con el espíritu navideño: planea raptar a Santa Claus y llenar la celebración de cambios sombríos. Solo su novia Sally comprende el error que está por cometer.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/pesadilla-antes-de-navidad-de-tim-burton/HO00003864/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/9aeb83c4-de68-4881-bb0b-1cff8c6fa1c4/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-ddc0cd9a89f7a27ea319.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "PRIMAVERA",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:55, 21:35. Venecia, siglo XVIII. Cecilia es una virtuosa del violín de 20 años que permanece confinada en el Hospicio de la Pietà. Su única escapatoria parece ser el matrimonio. Sin embargo, su vida cambia cuando Antonio Vivaldi, un compositor brillante y ambicioso, llega como nuevo profesor de violín. Bajo su tutela y a través de su música, Cecilia encuentra la fuerza para desafiar el destino que antes parecía inevitable.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/primavera/HO00003979/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/4fb79312-5829-4c01-ae4d-1b92e6b2b2d9/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-fdb48cfe043cd1fddb0e.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Ratones al ataque: Operación Navidad",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 15:35. Una familia de ratones se prepara para celebrar la Navidad perfecta en una casa de ensueño. Sin embargo, todo se trunca cuando llegan unos humanos dispuestos a pasar las fiestas en esa misma morada. Lo que en principio iba a ser una encantadora escapada navideña se convertirá rápidamente en una divertidísima y épica batalla entre ambas familias por defender el control del hogar.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/ratones-al-ataque-operacion-navidad/HO00003913/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/3fc2571a-74e1-4dee-9aca-7f0dd39d02c3/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-3909f6501ea21f1fe7f8.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Ruega por nosotras",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 12:35, 16:00, 18:40. Barcelona, 1974. Ana tiene 19 años y es, a ojos de su acomodada familia, una chica rebelde. Tras una fuga nocturna para acudir a un concierto callejero, su padre decide trasladarla a Madrid para ser internada en un reformatorio donde será sometida a un brutal régimen disciplinario. Allí tratará de sobrevivir buscando apoyo en la amistad de otras chicas, especialmente la de Sole, de una vitalidad contagiosa. Esa luminosa amistad será lo que mantendrá a Ana a flote.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/ruega-por-nosotras/HO00003889/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/2b43dbc3-b17e-4532-a49e-1b25b35ef6ea/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-34390633c037bc9762be.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "SCROOGE Y LOS FANTASMAS DE LA NAVIDAD",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 11:55, 16:15, 19:35, 22:20. Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/scrooge-y-los-fantasmas-de-la-navidad/HO00003892/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/0f5fb7d2-d465-44ea-844b-4c9984427513/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-684619f8e120db053e45.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Spider-Man: Brand New Day (re)",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 12:15, 18:45, 21:55. Tras el gran éxito global de Spider-Man: No Way Home, Spider-Man: Brand New Day marca una etapa completamente nueva para Peter Parker y Spider-Man. Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una sorprendente evolución física que amenaza su existencia, al mismo tiempo que un extraño nu",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/spider-man-brand-new-day-re/HO00003980/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/ffb7c620-9f8b-48a5-b9c2-c483150d1351/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-1dc79c580335c9511e03.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Taller LEGO de Navidad",
     "categoria": "Cultura/Patrimonio",
     "fecha": "08/12/2026",
@@ -577,66 +97,6 @@
     "fuente_url": "https://www.planomato.com/es/terrassa/p/taller-lego-de-navidad-terrassa",
     "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fgeneric%2Fcourses%2F10.jpg&w=1536&q=60",
     "imagen": "disenos/imagenes/fuente-17e85fb15579a8351ad9.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Trinidad",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 19:10, 21:50. A finales del siglo XIX una joven española llamada Trinidad (Gabriela Andrada) llega al Salvaje Oeste acompañada de su madre (Paz Vega) y de su hermana (Sofía Allepuz) huyendo de la justicia que la persigue en su país. Desafiando los roles que la sociedad de la época impone a las mujeres, Trinidad descubre su innata habilidad con las armas, un talento que le permite sostener a su familia, pero que también la convierte en blanco de prejuicios y enemigos, entre los que se encuentran la viuda Bronson (Karla Sofía Gascón). Cuando la joven pistolera es acusada injustamente de un crimen que no ha cometido, se verá obligada a convertirse en una fugitiva, liderando una banda ",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/trinidad/HO00003992/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/493fc824-b4db-4858-b6f4-c55d88acb849/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-f59467cceeca17e26612.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "UMAMUSUME: PRETTY DERBY – BEGINNING OF A NEW ER",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 12:20, 16:40. Jungle Pocket, conocida entre sus amigas íntimas como ‘Pokke’, es una Umamusume de espíritu libre que ha demostrado su dominio en la escena de las carreras libres. Abrumada por la majestuosa actuación de Fuji Kiseki en una carrera graduada de la Twinkle Series, decide enfrentarse ella misma a la Twinkle Series. Poco después de ingresar en la Tracen Academy, la escuela de entrenamiento de Umamusume, Pokke pasa a estar bajo la tutela de Tanabe, un entrenador veterano que impulsó el talento de Fuji Kiseki. Juntos, aspiran a dominar la serie de la Triple Corona, un conjunto de tres carreras a las que solo se puede optar una vez en la vida. Les aguardan rivales formidables",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/umamusume-pretty-derby-beginning-of-a-new-er/HO00003996/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/0b01ec1e-52f3-48a9-8900-cd3a98e48512/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-b40da6ba9d77824b453b.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Ahora los suegros son ellos",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 16:35, 17:20, 19:10, 20:15, 21:45. Este noviembre, el icono de la comedia y ganador de un Emmy, Ben Stiller, y el dos veces ganador del Oscar©, Robert de Niro, vuelven a reunirse, junto a la ganadora del Grammy y nominada al Oscar©, Ariana Grande, en \"Ahora los suegros son ellos\", la nueva entrega del la exitosa franquicia \"Los padres de ella\". Escrita y dirigida por John Hamburg, quien también co-escribió tres películas anteriores de \"Los padres de ella\", \"Ahora los suegros son ellos\" ha sido producida por la nominada al Oscar©, Jane Rosenthal y Robert De Niro para Tribeca Productions; y por Ben Stiller y el ganador al Oscar©, John Lesher para Red Hour Films.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/ahora-los-suegros-son-ellos/HO00003932/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/78647937-8c97-4e60-b65f-7ead8e82a9cb/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-661b75e34242be43349c.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Burundanga",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 16:20, 18:30, 21:55. Berta descubre que está embarazada y no sabe qué hacer, porque duda del amor de su pareja, Manel. Aconsejada por su amiga Sílvia, decide administrarle burundanga, la “droga de la verdad”. Cuando le hace efecto, Manel confirma que está enamorado de ella, pero también confiesa algo mucho más inesperado: forma parte de un comando etarra.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/burundanga/HO00003941/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/450a4e76-b2eb-4770-9b58-4f059736da28/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-9401863c46cdfd5e2c62.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Club Kid",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 17:05, 19:45, 22:25. Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/club-kid/HO00003943/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/6ab6426f-f5d5-4302-8719-460537304953/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-b977e0ba9c7335676574.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -652,138 +112,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Desposados",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 15:55, 18:05, 20:10, 22:20. Años después de pasar por el altar, tres parejas reciben una noticia inesperada: sus bodas nunca tuvieron validez legal. De pronto, aquello que parecía definitivo deja de serlo. Entre cuestionamientos, tentaciones, reencuentros y nuevas posibilidades, DESPOSADOS explora con humor y sensibilidad los vínculos que nos unen y la complejidad de las relaciones cuando el destino ofrece una inesperada segunda oportunidad.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/desposados/HO00003989/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/1d680b02-8dd6-4d40-9b04-fc7db08cdc7b/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-525f54c52c37425ea0ee.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Dune Parte 1",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 17:30. \"Dune\", el viaje de un héroe mítico que soporta una enorme carga emocional, cuenta la historia de Paul Atreides, un joven brillante que ha nacido con un destino más grande que él mismo. En esta epopeya, deberá viajar al planeta más peligroso del universo para asegurar el futuro de su familia y de su gente. Mientras las fuerzas del mal se enfrentan para hacerse con uno de los recursos más excepcionales del planeta, que tiene el poder de desbloquear todo el potencial de la humanidad, solo los que logren dominar sus miedos podrán sobrevivir.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/dune-parte-1/HO00003887/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/0519a39a-6f3e-4f3e-bc41-f588e9f75e69/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-0eb8cd2fa45c04443b30.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Dune Parte 2",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 21:15. Dune Parte Dos, explorará el mítico viaje de Paul Atreides mientras se une a Chani y a los Fremen en un camino de venganza contra los conspiradores que destruyeron a su familia. Ante la disyuntiva de elegir entre el amor de su vida y el destino del universo conocido, se esfuerza por evitar un futuro terrible que sólo él puede prever.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/dune-parte-2/HO00003888/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/a417079c-3035-4116-8a41-cd3d421658fa/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-699736f483b248430adf.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "El Director",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 16:10, 17:45. Tras más de dos décadas cubriendo guerras y conflictos, el corresponsal David Jiménez es nombrado director de uno de los principales diarios del país. Su defensa de un periodismo riguroso choca desde el principio con los intereses ocultos del diario, protegidos por Cardenal, el editor. Pronto, la capacidad de David al frente de la redacción será puesta a prueba.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/el-director/HO00003927/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/c7cc9d63-9f01-4301-bb0f-d23f66601134/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-38ed400be5b29f1a746f.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "En el corazón de la bestia",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 15:40. Tras sobrevivir a un brutal accidente aéreo, un oficial de Fuerzas Especiales y su perro de combate quedan atrapados en el corazón indomable de Alaska. Frente a una naturaleza implacable, ambos deberán luchar al límite por sobrevivir. Dirigida por David Ayer, EN EL CORAZÓN DE LA BESTIA es un intenso y emocionante thriller de aventuras sobre lealtad, coraje y el vínculo inquebrantable entre un soldado y su compañero más fiel en su mayor desafío.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/en-el-corazon-de-la-bestia/HO00003689/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/54ee3d12-af5d-4824-8e1b-c0c0db15cd29/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-97e67e8b271cce6a7e29.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Fatherland",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 17:15, 19:20, 21:25. FATHERLAND se centra en la relación entre el escritor ganador del Premio Nobel Thomas Mann y su hija Erika, actriz, escritora y piloto de rallies. En el verano de 1949 en plena Guerra Fría, padre e hija emprenden un viaje emocional y desafiante en un Buick negro a través de una Alemania en ruinas, desde la Fráncfort dominada por Estados Unidos hasta la Weimar controlada por la Unión Soviética. Tras dieciséis años de exilio en Estados Unidos, Thomas Mann debe enfrentarse no solo a una patria dividida, sino también a una profunda fractura dentro de su propia familia. Con «FATHERLAND», Pawlikowski retoma el hilo donde lo dejó con sus galardonadas «Ida» y «Cold War",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/fatherland/HO00003991/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/bb373889-aeb8-4c3c-b472-0414214dd49b/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-08ca738eb6af259484d5.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Hechizo: Bienvenidos a Hexe",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 15:45, 16:45, 18:20, 19:20, 20:45. Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/hechizo-bienvenidos-a-hexe/HO00003803/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/c5b17519-00c7-449a-98e4-c1e005181889/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-76b3f6d11dd550905938.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "I Want Your Sex",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 19:50, 22:05. Cuando el joven Elliot (Cooper Hoffman) consigue trabajo con la provocadora artista Erika Tracy (Olivia Wilde), sus fantasías se hacen realidad en el momento en que ella lo invita a convertirse en su musa sexual. Pero pronto Elliot se siente abrumado al ser arrastrado por Erika a un mundo de sexo, obsesión, poder y traición.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/i-want-your-sex/HO00003942/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/bd9737f7-d890-46b6-b669-018b8a88e71e/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-92c2f849f097e3ae0fbe.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "La Bola Negra",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:20, 21:40. 'La bola negra’ narra las vidas interconectadas de tres hombres en tres épocas distintas. Tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia; y una de las últimas obras, inacabada, de Federico García Lorca",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/la-bola-negra/HO00003633/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/deffa2d3-d4ca-4ee5-83ad-5814015e8185/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-d1d7d96cea1d64287930.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Las nuevas desventuras de Cliff Booth",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 15:45. Ambientada en 1977, la película sigue a Cliff Booth, un excascadista convertido en solucionador de problemas de los estudios de Hollywood. Operando en las sombras, Booth maneja los secretos más oscuros de la industria, desde escándalos hasta chantajes, y muestra una cara más cruda de la era dorada de Hollywood.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/las-nuevas-desventuras-de-cliff-booth/HO00003930/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f5e5bc91-1ef6-4e61-9990-0dd6ab04dadb/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-05e4ada780caadb8260a.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Los juegos del hambre: Amanecer en la cosecha",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 17:00, 18:00, 18:55, 20:30, 21:00, 21:30, 22:05. En Los Juegos Del Hambre: Amanecer En La Cosecha volveremos al mundo de Panem 24 años antes de los acontecimientos de la primera película, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, también denominados como el Segundo Vasallaje de los Veinticinco.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha/HO00003802/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/feb69afc-8d76-4c12-9657-0027d154157b/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-85d331708ad0ce738c07.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Mostra bibliogràfica: Històries amb gust de turró",
     "categoria": "Cultura/Patrimonio",
     "fecha": "09/12/2026",
@@ -793,126 +121,6 @@
     "fuente_url": "https://www.planomato.com/es/terrassa/p/mostra-bibliografica-histories-amb-gust-de-turro",
     "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2F1b3cbad6-8f04-8e15-cf23-fb95332c0edb_20261205_105444.jpg&w=1536&q=60",
     "imagen": "disenos/imagenes/fuente-71b1ee1fa3f651bb776a.png",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Noche de paz 2",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 16:55, 19:30, 22:10. Si te has portado bien, Papá Noel te traerá regalos, pero si has sido malo, traerá justicia. David Harbour vuelve a encarnar a Santa Claus en un trepidante nuevo capítulo del pandemonio navideño de la productora 87North, la fuerza impulsora detrás de Bullet Train, John Wick, El especialista, Atómica y la franquicia Nadie, otra vez en manos del director de acción Tommy Wirkola. En la descarnada sensación navideña de 2022, Noche de paz, un Santa Claus amargado, armado con técnicas de combate letales, se enfrentaba a un grupo de mercenarios para rescatar a una niña y a su familia. Ahora, el no tan simpático Papá Noel vuelve a enfundarse su traje para medirse con u",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/noche-de-paz-2/HO00003988/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/554f82d7-c76c-4c84-a7ec-143f8fd4f546/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-4ca116a09703559e4c38.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Oro sin ley",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 21:50. Oregón, 1933. Samuel Murphy (Ethan Hawke) es separado de su hija y enviado a un campo de trabajo. Un día, el alcaide Clancy (Russell Crowe) le ofrece la posibilidad de liberarlo si consigue pasar oro de contrabando a través de una peligrosa senda salvaje. ¿Hasta dónde será capaz de llegar Murphy por reencontrarse con su querida hija?",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/oro-sin-ley/HO00003966/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/1eab8148-7ee9-4b4b-9a29-f2b4fc6beb64/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-4fdaa616b06ae6a63ef0.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "PESADILLA ANTES DE NAVIDAD DE TIM BURTON",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 17:40. Jack Skellington, el Rey de Halloween, queda deslumbrado al descubrir la Navidad y se propone perfeccionarla. Pero su idea de la fiesta choca por completo con el espíritu navideño: planea raptar a Santa Claus y llenar la celebración de cambios sombríos. Solo su novia Sally comprende el error que está por cometer.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/pesadilla-antes-de-navidad-de-tim-burton/HO00003864/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/9aeb83c4-de68-4881-bb0b-1cff8c6fa1c4/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-ddc0cd9a89f7a27ea319.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Presentación del libro 'Cartografia dels vincles ocults' de Marcel Bartumeus Bacardit",
-    "categoria": "Cultura/Patrimonio",
-    "fecha": "09/12/2026",
-    "lugar": "Terrassa",
-    "descripcion": "Presentación del libro 'Cartografia dels vincles ocults' de Marcel Bartumeus Bacardit, con la participación de Lluïsa Quevedo, en el auditori del CUV de Terrassa.",
-    "fuente_nombre": "Planomato Terrassa",
-    "fuente_url": "https://www.planomato.com/es/terrassa/p/presentacion-libro-cartografia-vincles-ocults-terrasa",
-    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fgeneric%2Fbooks%2F10.jpg&w=1536&q=60",
-    "imagen": "disenos/imagenes/fuente-d7cc3b6edeefcbf473c2.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "PRIMAVERA",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:55, 21:35. Venecia, siglo XVIII. Cecilia es una virtuosa del violín de 20 años que permanece confinada en el Hospicio de la Pietà. Su única escapatoria parece ser el matrimonio. Sin embargo, su vida cambia cuando Antonio Vivaldi, un compositor brillante y ambicioso, llega como nuevo profesor de violín. Bajo su tutela y a través de su música, Cecilia encuentra la fuerza para desafiar el destino que antes parecía inevitable.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/primavera/HO00003979/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/4fb79312-5829-4c01-ae4d-1b92e6b2b2d9/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-fdb48cfe043cd1fddb0e.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Ratones al ataque: Operación Navidad",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 16:10. Una familia de ratones se prepara para celebrar la Navidad perfecta en una casa de ensueño. Sin embargo, todo se trunca cuando llegan unos humanos dispuestos a pasar las fiestas en esa misma morada. Lo que en principio iba a ser una encantadora escapada navideña se convertirá rápidamente en una divertidísima y épica batalla entre ambas familias por defender el control del hogar.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/ratones-al-ataque-operacion-navidad/HO00003913/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/3fc2571a-74e1-4dee-9aca-7f0dd39d02c3/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-3909f6501ea21f1fe7f8.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Ruega por nosotras",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 16:00, 18:40. Barcelona, 1974. Ana tiene 19 años y es, a ojos de su acomodada familia, una chica rebelde. Tras una fuga nocturna para acudir a un concierto callejero, su padre decide trasladarla a Madrid para ser internada en un reformatorio donde será sometida a un brutal régimen disciplinario. Allí tratará de sobrevivir buscando apoyo en la amistad de otras chicas, especialmente la de Sole, de una vitalidad contagiosa. Esa luminosa amistad será lo que mantendrá a Ana a flote.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/ruega-por-nosotras/HO00003889/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/2b43dbc3-b17e-4532-a49e-1b25b35ef6ea/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-34390633c037bc9762be.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Sanguine",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 22:30. Margot, una brillante pero insegura estudiante de medicina, lucha por sobrevivir al ritmo frenético de sus prácticas en urgencias. Sin embargo, el agotamiento no es su mayor problema: una oleada de pacientes jóvenes ingresa con síntomas inexplicables que desafían toda lógica clínica. A medida que la frontera entre su diagnóstico y su propia realidad se desdibuja, Margot descubre con horror que su cuerpo está empezando a replicar la misma y misteriosa patología que intenta curar.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/sanguine/HO00003934/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/e2dce5b4-6ecf-4a7b-9484-bf32489c0852/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-2171a7b86923e8b5056d.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "SCROOGE Y LOS FANTASMAS DE LA NAVIDAD",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 16:15, 19:35, 22:20. Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/scrooge-y-los-fantasmas-de-la-navidad/HO00003892/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/0f5fb7d2-d465-44ea-844b-4c9984427513/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-684619f8e120db053e45.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Spider-Man: Brand New Day (re)",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:45, 22:00. Tras el gran éxito global de Spider-Man: No Way Home, Spider-Man: Brand New Day marca una etapa completamente nueva para Peter Parker y Spider-Man. Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una sorprendente evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo pat",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/spider-man-brand-new-day-re/HO00003980/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/ffb7c620-9f8b-48a5-b9c2-c483150d1351/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-1dc79c580335c9511e03.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -928,42 +136,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Trinidad",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 16:30, 19:10. A finales del siglo XIX una joven española llamada Trinidad (Gabriela Andrada) llega al Salvaje Oeste acompañada de su madre (Paz Vega) y de su hermana (Sofía Allepuz) huyendo de la justicia que la persigue en su país. Desafiando los roles que la sociedad de la época impone a las mujeres, Trinidad descubre su innata habilidad con las armas, un talento que le permite sostener a su familia, pero que también la convierte en blanco de prejuicios y enemigos, entre los que se encuentran la viuda Bronson (Karla Sofía Gascón). Cuando la joven pistolera es acusada injustamente de un crimen que no ha cometido, se verá obligada a convertirse en una fugitiva, liderando una banda ",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/trinidad/HO00003992/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/493fc824-b4db-4858-b6f4-c55d88acb849/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-f59467cceeca17e26612.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "UMAMUSUME: PRETTY DERBY – BEGINNING OF A NEW ER",
-    "categoria": "Cine",
-    "fecha": "09/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 21:50. Jungle Pocket, conocida entre sus amigas íntimas como ‘Pokke’, es una Umamusume de espíritu libre que ha demostrado su dominio en la escena de las carreras libres. Abrumada por la majestuosa actuación de Fuji Kiseki en una carrera graduada de la Twinkle Series, decide enfrentarse ella misma a la Twinkle Series. Poco después de ingresar en la Tracen Academy, la escuela de entrenamiento de Umamusume, Pokke pasa a estar bajo la tutela de Tanabe, un entrenador veterano que impulsó el talento de Fuji Kiseki. Juntos, aspiran a dominar la serie de la Triple Corona, un conjunto de tres carreras a las que solo se puede optar una vez en la vida. Les aguardan rivales formidables de la ",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/umamusume-pretty-derby-beginning-of-a-new-er/HO00003996/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/0b01ec1e-52f3-48a9-8900-cd3a98e48512/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-b40da6ba9d77824b453b.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Ahora los suegros son ellos",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 16:35, 17:20, 19:10, 20:15, 21:45. Este noviembre, el icono de la comedia y ganador de un Emmy, Ben Stiller, y el dos veces ganador del Oscar©, Robert de Niro, vuelven a reunirse, junto a la ganadora del Grammy y nominada al Oscar©, Ariana Grande, en \"Ahora los suegros son ellos\", la nueva entrega del la exitosa franquicia \"Los padres de ella\". Escrita y dirigida por John Hamburg, quien también co-escribió tres películas anteriores de \"Los padres de ella\", \"Ahora los suegros son ellos\" ha sido producida por la nominada al Oscar©, Jane Rosenthal y Robert De Niro para Tribeca Productions; y por Ben Stiller y el ganador al Oscar©, John Lesher para Red Hour Films.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/ahora-los-suegros-son-ellos/HO00003932/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/78647937-8c97-4e60-b65f-7ead8e82a9cb/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-661b75e34242be43349c.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "August Puig - Eugeni Forcano",
     "categoria": "Cultura/Patrimonio",
     "fecha": "10/12/2026",
@@ -973,138 +145,6 @@
     "fuente_url": "https://www.lafactcultural.cat/exposicio/august-puig-eugeni-forcano/",
     "imagen": "disenos/imagenes/evento-f6f71dec95947d1037be.svg",
     "imagen_origen": "ilustracion"
-  },
-  {
-    "titulo": "Burundanga",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 16:20, 18:30, 21:55. Berta descubre que está embarazada y no sabe qué hacer, porque duda del amor de su pareja, Manel. Aconsejada por su amiga Sílvia, decide administrarle burundanga, la “droga de la verdad”. Cuando le hace efecto, Manel confirma que está enamorado de ella, pero también confiesa algo mucho más inesperado: forma parte de un comando etarra.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/burundanga/HO00003941/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/450a4e76-b2eb-4770-9b58-4f059736da28/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-9401863c46cdfd5e2c62.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Club Kid",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 17:05, 19:45, 22:25. Peter (Jordan Firstman), un promotor de fiestas underground de Nueva York acostumbrado a vivir entre excesos, música electrónica y noches interminables, ve cómo su mundo da un vuelco cuando una desconocida aparece en su puerta con Arlo (Reggie Absolom), un niño de 10 años que asegura que es su hijo. Lo que comienza como una situación imposible pronto da paso a una loca, divertida y tierna conexión, tan inesperada como transformadora",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/club-kid/HO00003943/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/6ab6426f-f5d5-4302-8719-460537304953/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-b977e0ba9c7335676574.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Concierto de Navidad de André Rieu 2026",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 20:15. André Rieu y su Orquesta Johann Strauss regresan con un concierto navideño totalmente nuevo, que lleva a los cines un evento festivo de primer nivel. Con la extraordinaria voz de Emma Kok, tenores de renombre e invitados especiales, esta producción está pensada para deleitar al público e impulsar la asistencia durante la temporada.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/concierto-de-navidad-de-andre-rieu-2026/HO00003883/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/01698c43-5be6-4e6a-b235-1970a1d5048f/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-edb81af38ffd9dfbf7b7.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Desposados",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 15:55, 18:05, 20:10, 22:20. Años después de pasar por el altar, tres parejas reciben una noticia inesperada: sus bodas nunca tuvieron validez legal. De pronto, aquello que parecía definitivo deja de serlo. Entre cuestionamientos, tentaciones, reencuentros y nuevas posibilidades, DESPOSADOS explora con humor y sensibilidad los vínculos que nos unen y la complejidad de las relaciones cuando el destino ofrece una inesperada segunda oportunidad.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/desposados/HO00003989/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/1d680b02-8dd6-4d40-9b04-fc7db08cdc7b/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-525f54c52c37425ea0ee.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Dune Parte 1",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 17:30. \"Dune\", el viaje de un héroe mítico que soporta una enorme carga emocional, cuenta la historia de Paul Atreides, un joven brillante que ha nacido con un destino más grande que él mismo. En esta epopeya, deberá viajar al planeta más peligroso del universo para asegurar el futuro de su familia y de su gente. Mientras las fuerzas del mal se enfrentan para hacerse con uno de los recursos más excepcionales del planeta, que tiene el poder de desbloquear todo el potencial de la humanidad, solo los que logren dominar sus miedos podrán sobrevivir.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/dune-parte-1/HO00003887/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/0519a39a-6f3e-4f3e-bc41-f588e9f75e69/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-0eb8cd2fa45c04443b30.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Dune Parte 2",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 21:15. Dune Parte Dos, explorará el mítico viaje de Paul Atreides mientras se une a Chani y a los Fremen en un camino de venganza contra los conspiradores que destruyeron a su familia. Ante la disyuntiva de elegir entre el amor de su vida y el destino del universo conocido, se esfuerza por evitar un futuro terrible que sólo él puede prever.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/dune-parte-2/HO00003888/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/a417079c-3035-4116-8a41-cd3d421658fa/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-699736f483b248430adf.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "El Director",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 16:10, 17:45. Tras más de dos décadas cubriendo guerras y conflictos, el corresponsal David Jiménez es nombrado director de uno de los principales diarios del país. Su defensa de un periodismo riguroso choca desde el principio con los intereses ocultos del diario, protegidos por Cardenal, el editor. Pronto, la capacidad de David al frente de la redacción será puesta a prueba.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/el-director/HO00003927/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/c7cc9d63-9f01-4301-bb0f-d23f66601134/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-38ed400be5b29f1a746f.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "En el corazón de la bestia",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 15:40. Tras sobrevivir a un brutal accidente aéreo, un oficial de Fuerzas Especiales y su perro de combate quedan atrapados en el corazón indomable de Alaska. Frente a una naturaleza implacable, ambos deberán luchar al límite por sobrevivir. Dirigida por David Ayer, EN EL CORAZÓN DE LA BESTIA es un intenso y emocionante thriller de aventuras sobre lealtad, coraje y el vínculo inquebrantable entre un soldado y su compañero más fiel en su mayor desafío.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/en-el-corazon-de-la-bestia/HO00003689/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/54ee3d12-af5d-4824-8e1b-c0c0db15cd29/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-97e67e8b271cce6a7e29.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Fatherland",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 15:55, 18:10, 21:50. FATHERLAND se centra en la relación entre el escritor ganador del Premio Nobel Thomas Mann y su hija Erika, actriz, escritora y piloto de rallies. En el verano de 1949 en plena Guerra Fría, padre e hija emprenden un viaje emocional y desafiante en un Buick negro a través de una Alemania en ruinas, desde la Fráncfort dominada por Estados Unidos hasta la Weimar controlada por la Unión Soviética. Tras dieciséis años de exilio en Estados Unidos, Thomas Mann debe enfrentarse no solo a una patria dividida, sino también a una profunda fractura dentro de su propia familia. Con «FATHERLAND», Pawlikowski retoma el hilo donde lo dejó con sus galardonadas «Ida» y «Cold War",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/fatherland/HO00003991/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/bb373889-aeb8-4c3c-b472-0414214dd49b/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-08ca738eb6af259484d5.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Hechizo: Bienvenidos a Hexe",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 15:45, 16:45, 18:20, 19:20, 20:45. Billie, una adolescente impulsiva y poco convencional, desata accidentalmente unos poderes mágicos secretos y sale disparada de los suburbios hacia un reino mágico llamado Hexe, donde la reciben Ms. Quill y Elias Quire. A medida que se desarrolla el viaje de Billie, descubre misterios familiares que podrían cambiar para siempre el mundo mágico de las brujas.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/hechizo-bienvenidos-a-hexe/HO00003803/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/c5b17519-00c7-449a-98e4-c1e005181889/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-76b3f6d11dd550905938.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "I Want Your Sex",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 19:50, 22:05. Cuando el joven Elliot (Cooper Hoffman) consigue trabajo con la provocadora artista Erika Tracy (Olivia Wilde), sus fantasías se hacen realidad en el momento en que ella lo invita a convertirse en su musa sexual. Pero pronto Elliot se siente abrumado al ser arrastrado por Erika a un mundo de sexo, obsesión, poder y traición.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/i-want-your-sex/HO00003942/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/bd9737f7-d890-46b6-b669-018b8a88e71e/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-92c2f849f097e3ae0fbe.jpg",
-    "imagen_origen": "fuente"
   },
   {
     "titulo": "Jam Vocal. El Cafè de l’Aula",
@@ -1119,20 +159,8 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "La Bola Negra",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:20, 21:40. 'La bola negra’ narra las vidas interconectadas de tres hombres en tres épocas distintas. Tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia; y una de las últimas obras, inacabada, de Federico García Lorca",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/la-bola-negra/HO00003633/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/deffa2d3-d4ca-4ee5-83ad-5814015e8185/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-d1d7d96cea1d64287930.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "La magia del tió en LaFACT",
-    "categoria": "Cultura/Patrimonio",
+    "categoria": "Teatro/Danza",
     "fecha": "10/12/2026",
     "lugar": "Terrassa",
     "descripcion": "Espectáculo navideño infantil 'La magia del tió' en La Factoria Cultural de Terrassa, gratuito y para todas las edades.",
@@ -1140,138 +168,6 @@
     "fuente_url": "https://www.planomato.com/es/terrassa/p/la-magia-del-tio-lafact",
     "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fentities%2Fr4xydjbp17tonea_20261207_153017.jpg&w=1536&q=60",
     "imagen": "disenos/imagenes/fuente-c152ccc4bcb02f8495b0.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Las nuevas desventuras de Cliff Booth",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 19:00. Ambientada en 1977, la película sigue a Cliff Booth, un excascadista convertido en solucionador de problemas de los estudios de Hollywood. Operando en las sombras, Booth maneja los secretos más oscuros de la industria, desde escándalos hasta chantajes, y muestra una cara más cruda de la era dorada de Hollywood.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/las-nuevas-desventuras-de-cliff-booth/HO00003930/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f5e5bc91-1ef6-4e61-9990-0dd6ab04dadb/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-05e4ada780caadb8260a.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Los juegos del hambre: Amanecer en la cosecha",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 15:45, 17:00, 18:00, 20:30, 21:00, 21:30, 22:05. En Los Juegos Del Hambre: Amanecer En La Cosecha volveremos al mundo de Panem 24 años antes de los acontecimientos de la primera película, comenzando en la mañana de la cosecha de los 50º Juegos del Hambre, también denominados como el Segundo Vasallaje de los Veinticinco.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha/HO00003802/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/feb69afc-8d76-4c12-9657-0027d154157b/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-85d331708ad0ce738c07.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Noche de paz 2",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 16:55, 19:30, 22:10. Si te has portado bien, Papá Noel te traerá regalos, pero si has sido malo, traerá justicia. David Harbour vuelve a encarnar a Santa Claus en un trepidante nuevo capítulo del pandemonio navideño de la productora 87North, la fuerza impulsora detrás de Bullet Train, John Wick, El especialista, Atómica y la franquicia Nadie, otra vez en manos del director de acción Tommy Wirkola. En la descarnada sensación navideña de 2022, Noche de paz, un Santa Claus amargado, armado con técnicas de combate letales, se enfrentaba a un grupo de mercenarios para rescatar a una niña y a su familia. Ahora, el no tan simpático Papá Noel vuelve a enfundarse su traje para medirse con u",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/noche-de-paz-2/HO00003988/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/554f82d7-c76c-4c84-a7ec-143f8fd4f546/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-4ca116a09703559e4c38.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Oro sin ley",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 21:50. Oregón, 1933. Samuel Murphy (Ethan Hawke) es separado de su hija y enviado a un campo de trabajo. Un día, el alcaide Clancy (Russell Crowe) le ofrece la posibilidad de liberarlo si consigue pasar oro de contrabando a través de una peligrosa senda salvaje. ¿Hasta dónde será capaz de llegar Murphy por reencontrarse con su querida hija?",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/oro-sin-ley/HO00003966/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/1eab8148-7ee9-4b4b-9a29-f2b4fc6beb64/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-4fdaa616b06ae6a63ef0.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "PESADILLA ANTES DE NAVIDAD DE TIM BURTON",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 17:40. Jack Skellington, el Rey de Halloween, queda deslumbrado al descubrir la Navidad y se propone perfeccionarla. Pero su idea de la fiesta choca por completo con el espíritu navideño: planea raptar a Santa Claus y llenar la celebración de cambios sombríos. Solo su novia Sally comprende el error que está por cometer.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/pesadilla-antes-de-navidad-de-tim-burton/HO00003864/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/9aeb83c4-de68-4881-bb0b-1cff8c6fa1c4/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-ddc0cd9a89f7a27ea319.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "PRIMAVERA",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:55, 21:35. Venecia, siglo XVIII. Cecilia es una virtuosa del violín de 20 años que permanece confinada en el Hospicio de la Pietà. Su única escapatoria parece ser el matrimonio. Sin embargo, su vida cambia cuando Antonio Vivaldi, un compositor brillante y ambicioso, llega como nuevo profesor de violín. Bajo su tutela y a través de su música, Cecilia encuentra la fuerza para desafiar el destino que antes parecía inevitable.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/primavera/HO00003979/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/4fb79312-5829-4c01-ae4d-1b92e6b2b2d9/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-fdb48cfe043cd1fddb0e.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Ratones al ataque: Operación Navidad",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 16:10. Una familia de ratones se prepara para celebrar la Navidad perfecta en una casa de ensueño. Sin embargo, todo se trunca cuando llegan unos humanos dispuestos a pasar las fiestas en esa misma morada. Lo que en principio iba a ser una encantadora escapada navideña se convertirá rápidamente en una divertidísima y épica batalla entre ambas familias por defender el control del hogar.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/ratones-al-ataque-operacion-navidad/HO00003913/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/3fc2571a-74e1-4dee-9aca-7f0dd39d02c3/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-3909f6501ea21f1fe7f8.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Ruega por nosotras",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 16:00, 18:40. Barcelona, 1974. Ana tiene 19 años y es, a ojos de su acomodada familia, una chica rebelde. Tras una fuga nocturna para acudir a un concierto callejero, su padre decide trasladarla a Madrid para ser internada en un reformatorio donde será sometida a un brutal régimen disciplinario. Allí tratará de sobrevivir buscando apoyo en la amistad de otras chicas, especialmente la de Sole, de una vitalidad contagiosa. Esa luminosa amistad será lo que mantendrá a Ana a flote.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/ruega-por-nosotras/HO00003889/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/2b43dbc3-b17e-4532-a49e-1b25b35ef6ea/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-34390633c037bc9762be.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Sanguine",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 22:30. Margot, una brillante pero insegura estudiante de medicina, lucha por sobrevivir al ritmo frenético de sus prácticas en urgencias. Sin embargo, el agotamiento no es su mayor problema: una oleada de pacientes jóvenes ingresa con síntomas inexplicables que desafían toda lógica clínica. A medida que la frontera entre su diagnóstico y su propia realidad se desdibuja, Margot descubre con horror que su cuerpo está empezando a replicar la misma y misteriosa patología que intenta curar.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/sanguine/HO00003934/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/e2dce5b4-6ecf-4a7b-9484-bf32489c0852/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-2171a7b86923e8b5056d.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "SCROOGE Y LOS FANTASMAS DE LA NAVIDAD",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 16:15, 19:35, 22:20. Reimaginación del clásico literario, una historia de fantasmas ambientada en el Londres de Dickens que sigue el viaje sobrenatural de un hombre para enfrentarse a su pasado, presente y futuro y luchar por una segunda oportunidad.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/scrooge-y-los-fantasmas-de-la-navidad/HO00003892/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/0f5fb7d2-d465-44ea-844b-4c9984427513/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-684619f8e120db053e45.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Spider-Man: Brand New Day (re)",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:45, 22:00. Tras el gran éxito global de Spider-Man: No Way Home, Spider-Man: Brand New Day marca una etapa completamente nueva para Peter Parker y Spider-Man. Han pasado cuatro años desde los acontecimientos de No Way Home, y Peter Parker ahora es un adulto que vive completamente solo, ha desaparecido voluntariamente de las vidas y recuerdos de quienes ama. Combatiendo el crimen en una Nueva York que ya no conoce su nombre, se ha dedicado por completo a proteger su ciudad—un Spider-Man a tiempo completo—, pero a medida que aumentan las exigencias sobre él, la presión desencadena una sorprendente evolución física que amenaza su existencia, al mismo tiempo que un extraño nuevo pat",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/spider-man-brand-new-day-re/HO00003980/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/ffb7c620-9f8b-48a5-b9c2-c483150d1351/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-1dc79c580335c9511e03.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -1311,18 +207,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Trinidad",
-    "categoria": "Cine",
-    "fecha": "10/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 16:30, 19:10. A finales del siglo XIX una joven española llamada Trinidad (Gabriela Andrada) llega al Salvaje Oeste acompañada de su madre (Paz Vega) y de su hermana (Sofía Allepuz) huyendo de la justicia que la persigue en su país. Desafiando los roles que la sociedad de la época impone a las mujeres, Trinidad descubre su innata habilidad con las armas, un talento que le permite sostener a su familia, pero que también la convierte en blanco de prejuicios y enemigos, entre los que se encuentran la viuda Bronson (Karla Sofía Gascón). Cuando la joven pistolera es acusada injustamente de un crimen que no ha cometido, se verá obligada a convertirse en una fugitiva, liderando una banda ",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/trinidad/HO00003992/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/493fc824-b4db-4858-b6f4-c55d88acb849/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-f59467cceeca17e26612.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Xerrada formativa: Primers auxilis en nadons i infants",
     "categoria": "Cultura/Patrimonio",
     "fecha": "10/12/2026",
@@ -1359,30 +243,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "EDUARDO MANOSTIJERAS",
-    "categoria": "Cine",
-    "fecha": "11/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 21:50. Una noche de Navidad, una abuela relata a su nieta la historia de Eduardo Manostijeras (Johnny Depp), un chico creado por un excéntrico inventor (Vincent Price) que murió sin concluir su creación, por lo que el joven quedó con tijeras en vez de manos.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/eduardo-manostijeras/HO00003928/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/ff55ba76-6f24-42df-b031-2b4457e12191/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-fb03a787000e9bc54d82.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "EL DIARIO DE BRIDGET JONES",
-    "categoria": "Cine",
-    "fecha": "11/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 19:40. Bridget Jones es una treintañera soltera, llena de inseguridades y con la vida amorosa hecha un desastre. Sus metas son dos: bajar de peso y encontrar el amor verdadero. En Año Nuevo se propone adelgazar y empezar un diario, pero pronto su corazón queda dividido entre dos hombres: Daniel Cleaver, su jefe, encantador, atractivo y peligroso, y Mark Darcy, viejo amigo de la familia, que al principio le resulta demasiado serio y aburrido.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/el-diario-de-bridget-jones/HO00003907/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/3b4f8dbf-7a00-4361-bc6c-c4f664beec99/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-3c1678643fa5bd0ccc57.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Gorka Benítez Quartet. Nova Jazz Cava",
     "categoria": "Música/Jazz",
     "fecha": "11/12/2026",
@@ -1396,7 +256,7 @@
   },
   {
     "titulo": "La magia del tió en LaFACT",
-    "categoria": "Teatro/Danza",
+    "categoria": "Cultura/Patrimonio",
     "fecha": "11/12/2026",
     "lugar": "Terrassa",
     "descripcion": "Espectáculo navideño de teatro y títeres protagonizado por personas con discapacidad intelectual de LaFACT, con la construcción de un tió como recuerdo.",
@@ -1444,18 +304,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "POLAR EXPRESS",
-    "categoria": "Cine",
-    "fecha": "11/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 17:25. Una noche de Navidad cubierta de nieve, un niño se embarca en un viaje extraordinario en tren rumbo al Polo Norte. Así comienza una aventura que lo llevará a conocerse mejor y le mostrará que la magia siempre está al alcance, siempre que uno crea en ella.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/polar-express/HO00003929/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/c47af137-0a96-4e90-907c-7ac79f73c944/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-64469048db21939756e1.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Sessió de jocs de taula 'Ens la juguem!'",
     "categoria": "Cultura/Patrimonio",
     "fecha": "11/12/2026",
@@ -1469,7 +317,7 @@
   },
   {
     "titulo": "Son de Cajón - Tributo a Estopa, Delinqüentes y Kiko Veneno",
-    "categoria": "Cultura/Patrimonio",
+    "categoria": "Música/Jazz",
     "fecha": "11/12/2026",
     "lugar": "Terrassa",
     "descripcion": "Concierto tributo de Son de Cajón con canciones de Estopa, Delinqüents y Kiko Veneno en la Sala Ball Vallès.",
@@ -1577,18 +425,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "EDUARDO MANOSTIJERAS",
-    "categoria": "Cine",
-    "fecha": "12/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 19:40. Una noche de Navidad, una abuela relata a su nieta la historia de Eduardo Manostijeras (Johnny Depp), un chico creado por un excéntrico inventor (Vincent Price) que murió sin concluir su creación, por lo que el joven quedó con tijeras en vez de manos.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/eduardo-manostijeras/HO00003928/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/ff55ba76-6f24-42df-b031-2b4457e12191/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-fb03a787000e9bc54d82.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "El Cascanueces - PAR en Dansa",
     "categoria": "Teatro/Danza",
     "fecha": "12/12/2026",
@@ -1599,18 +435,6 @@
     "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Ftrenca-portada-1025x427_20260626_132951.jpg&w=1536&q=60",
     "fecha_fin": "13/12/2026",
     "imagen": "disenos/imagenes/fuente-b4132062555a117e11d9.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "EL DIARIO DE BRIDGET JONES",
-    "categoria": "Cine",
-    "fecha": "12/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 22:05. Bridget Jones es una treintañera soltera, llena de inseguridades y con la vida amorosa hecha un desastre. Sus metas son dos: bajar de peso y encontrar el amor verdadero. En Año Nuevo se propone adelgazar y empezar un diario, pero pronto su corazón queda dividido entre dos hombres: Daniel Cleaver, su jefe, encantador, atractivo y peligroso, y Mark Darcy, viejo amigo de la familia, que al principio le resulta demasiado serio y aburrido.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/el-diario-de-bridget-jones/HO00003907/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/3b4f8dbf-7a00-4361-bc6c-c4f664beec99/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-3c1678643fa5bd0ccc57.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -1733,18 +557,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "POLAR EXPRESS",
-    "categoria": "Cine",
-    "fecha": "12/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 17:25. Una noche de Navidad cubierta de nieve, un niño se embarca en un viaje extraordinario en tren rumbo al Polo Norte. Así comienza una aventura que lo llevará a conocerse mejor y le mostrará que la magia siempre está al alcance, siempre que uno crea en ella.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/polar-express/HO00003929/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/c47af137-0a96-4e90-907c-7ac79f73c944/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-64469048db21939756e1.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Presentació Puja la tren",
     "categoria": "Cultura/Patrimonio",
     "fecha": "12/12/2026",
@@ -1793,30 +605,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "EDUARDO MANOSTIJERAS",
-    "categoria": "Cine",
-    "fecha": "13/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 21:50. Una noche de Navidad, una abuela relata a su nieta la historia de Eduardo Manostijeras (Johnny Depp), un chico creado por un excéntrico inventor (Vincent Price) que murió sin concluir su creación, por lo que el joven quedó con tijeras en vez de manos.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/eduardo-manostijeras/HO00003928/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/ff55ba76-6f24-42df-b031-2b4457e12191/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-fb03a787000e9bc54d82.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "EL DIARIO DE BRIDGET JONES",
-    "categoria": "Cine",
-    "fecha": "13/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 19:40. Bridget Jones es una treintañera soltera, llena de inseguridades y con la vida amorosa hecha un desastre. Sus metas son dos: bajar de peso y encontrar el amor verdadero. En Año Nuevo se propone adelgazar y empezar un diario, pero pronto su corazón queda dividido entre dos hombres: Daniel Cleaver, su jefe, encantador, atractivo y peligroso, y Mark Darcy, viejo amigo de la familia, que al principio le resulta demasiado serio y aburrido.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/el-diario-de-bridget-jones/HO00003907/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/3b4f8dbf-7a00-4361-bc6c-c4f664beec99/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-3c1678643fa5bd0ccc57.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "El Trencanous",
     "categoria": "Cultura/Patrimonio",
     "fecha": "13/12/2026",
@@ -1852,18 +640,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "POLAR EXPRESS",
-    "categoria": "Cine",
-    "fecha": "13/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 17:25. Una noche de Navidad cubierta de nieve, un niño se embarca en un viaje extraordinario en tren rumbo al Polo Norte. Así comienza una aventura que lo llevará a conocerse mejor y le mostrará que la magia siempre está al alcance, siempre que uno crea en ella.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/polar-express/HO00003929/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/c47af137-0a96-4e90-907c-7ac79f73c944/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-64469048db21939756e1.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Visita teatralitzada «Tants fils, tantes trames! de Teresa Sánchez. CDMT",
     "categoria": "Teatro/Danza",
     "fecha": "13/12/2026",
@@ -1886,17 +662,6 @@
     "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fgeneric%2Fsports%2F4.jpg&w=1536&q=60",
     "imagen": "disenos/imagenes/fuente-4cc0cef680a1e03a3e1a.jpg",
     "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "SECRET FLASHBACK (14 Diciembre 2026)",
-    "categoria": "Cine",
-    "fecha": "14/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 19:45. Traemos de vuelta grandes clásicos del cine de todos los tiempos a precio reducido. Cada dos semanas, los lunes a las 19:45h, tienes una cita en Cinesa para disfrutar de nuestros Secret Flashback en VOSE*. *VOSE: Versión Original Subtitulada al Español",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/secret-flashback-14-diciembre-2026/HO00003911/",
-    "imagen": "disenos/imagenes/evento-6bbb6e6ae6de452d5292.svg",
-    "imagen_origen": "ilustracion"
   },
   {
     "titulo": "Taller de Nadal: Crea la teva corona nadalenca",
@@ -1934,18 +699,6 @@
     "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fvenues%2F29669a88-3772-41ce-9b0a-81bf063e07f3_20261205_042010.jpg&w=1536&q=60",
     "fecha_fin": "05/01/2027",
     "imagen": "disenos/imagenes/fuente-2739564361525a7299cf.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Dune: Parte Tres",
-    "categoria": "Cine",
-    "fecha": "15/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 19:00, 19:30, 20:00. De Warner Bros. Pictures y Legendary Pictures nos llega Dune: Part Tres, trilogía épica del cineasta nominado al Oscar Denis Villeneuve que nos lleva a su sorprendente conclusión. Dune: Part Tres está situada casi dos décadas después de que Paul Atreides tomó control de Imperium. Actualmente, Paul, un Emperador desalmado, debe hacer frente a las consecuencias de su reino al llegar los antiguos aliados, donde emergen nuevas y terroríficas amenazas y la traición se esconde tras cada sombra. Obsesionado por visiones del colapso Imperialista y la reaparición de su antiguo amor perdido, Paul es absorbido por una conspiración radical, con Chani en el centro del miste",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/7350f46b-93d0-466e-ada2-17a29655db09/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-604c98e8f69cf3bc8480.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -2107,18 +860,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Fira de Santa Llúcia, a la Plaça Vella",
-    "categoria": "Cultura/Patrimonio",
-    "fecha": "17/12/2026",
-    "lugar": "Terrassa",
-    "descripcion": "Si un cop hagueu trobat el tió al parc de Sant Jordi encara us falten elements decoratius per la llar per aquest Nadal, heu de passar per la Fira de Santa Llúcia, a la Plaça Vella. Les parades de la tradicional fira, que estaran obertes fins el 17 de desembre, ofereixen tot tipus de productes per guarnir el Nadal, com ara figuretes de pessebre, llums, arbres, verd nadalenc, ornamentació i ceràmica.",
-    "fuente_nombre": "Diari de Terrassa",
-    "fuente_url": "https://www.diarideterrassa.com/terrassa/els-millors-plans-per-fer-a-terrassa-i-mes-enlla-i-entrar-en-el-mode-nadal-aquest-pont-de-la-purissima.html",
-    "imagen_url": "https://www.diarideterrassa.com/webp-media/articulos-806201-1200w.jpg.webp",
-    "imagen": "disenos/imagenes/fuente-b90ffd7d00b03e5552d4.webp",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Les Bouffons Manuche Quartet + Jam Session",
     "categoria": "Música/Jazz",
     "fecha": "17/12/2026",
@@ -2191,30 +932,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Vengadores: Doomsday",
-    "categoria": "Cine",
-    "fecha": "17/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 15:15, 15:45, 16:15, 17:30, 18:30, 18:45, 19:30, 20:00, 21:15, 22:15, 22:30. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebas",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/31e81090-e9e4-4e85-8217-ccb11e0e1221/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-10602509f057289fd8a2.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Vengadores: Doomsday (Infinity Vision)",
-    "categoria": "Cine",
-    "fecha": "17/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 15:00, 17:00, 18:00, 19:00, 20:45, 21:45, 22:45. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Le",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f8dedeba-a8be-4861-a5be-3a79c6562a10/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-651c5b0812c3fe70db30.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Anton Jarl Quartet Plays Coltrane \"100 anys\"",
     "categoria": "Música/Jazz",
     "fecha": "18/12/2026",
@@ -2228,7 +945,7 @@
   },
   {
     "titulo": "Cicle Gaudí: L'olivia i el terratrèmol invisible. Irene Iborra",
-    "categoria": "Cultura/Patrimonio",
+    "categoria": "Cine",
     "fecha": "18/12/2026",
     "lugar": "Terrassa",
     "descripcion": "Proyección de la película de animación 'L'Olivia i el terratrèmol invisible', de Irene Iborra, dentro del ciclo Gaudí.",
@@ -2260,18 +977,6 @@
     "fuente_url": "https://www.planomato.com/es/terrassa/p/concierto-navidad-escola-isaac-peral-terrassa",
     "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fgenerated_images%2Ftmp2zgcot31.jpg&w=1536&q=60",
     "imagen": "disenos/imagenes/fuente-0f73c7340a2916dafa30.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Dune: Parte Tres",
-    "categoria": "Cine",
-    "fecha": "18/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 15:20, 16:20, 17:10, 17:40, 18:10, 18:40, 19:40, 20:30, 21:00, 21:30, 22:00, 23:00. De Warner Bros. Pictures y Legendary Pictures nos llega Dune: Part Tres, trilogía épica del cineasta nominado al Oscar Denis Villeneuve que nos lleva a su sorprendente conclusión. Dune: Part Tres está situada casi dos décadas después de que Paul Atreides tomó control de Imperium. Actualmente, Paul, un Emperador desalmado, debe hacer frente a las consecuencias de su reino al llegar los antiguos aliados, donde emergen nuevas y terroríficas amenazas y la traición se esconde tras cada sombra. Obsesionado por visiones del colapso Imperialista y la reaparición de su antiguo amor perdido, Paul es absorbido",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/7350f46b-93d0-466e-ada2-17a29655db09/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-604c98e8f69cf3bc8480.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -2360,30 +1065,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Vengadores: Doomsday",
-    "categoria": "Cine",
-    "fecha": "18/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 15:45, 16:15, 17:30, 18:30, 19:30, 20:00, 21:15, 22:15. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harb",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/31e81090-e9e4-4e85-8217-ccb11e0e1221/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-10602509f057289fd8a2.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Vengadores: Doomsday (Infinity Vision)",
-    "categoria": "Cine",
-    "fecha": "18/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 17:00, 18:00, 19:00, 20:45, 21:45, 22:45. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia W",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f8dedeba-a8be-4861-a5be-3a79c6562a10/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-651c5b0812c3fe70db30.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Discoteca Inclusiva",
     "categoria": "Cultura/Patrimonio",
     "fecha": "19/12/2026",
@@ -2393,18 +1074,6 @@
     "fuente_url": "https://www.planomato.com/es/terrassa/p/discoteca-inclusiva-terrassa",
     "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fvenues%2Flegends-dance-hall-divendres-country_20261120_230742.webp&w=1536&q=60",
     "imagen": "disenos/imagenes/fuente-66233eb5baa8203169c3.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Dune: Parte Tres",
-    "categoria": "Cine",
-    "fecha": "19/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 15:20, 16:20, 17:10, 17:40, 18:10, 18:40, 19:40, 20:30, 21:00, 21:30, 22:00, 23:00. De Warner Bros. Pictures y Legendary Pictures nos llega Dune: Part Tres, trilogía épica del cineasta nominado al Oscar Denis Villeneuve que nos lleva a su sorprendente conclusión. Dune: Part Tres está situada casi dos décadas después de que Paul Atreides tomó control de Imperium. Actualmente, Paul, un Emperador desalmado, debe hacer frente a las consecuencias de su reino al llegar los antiguos aliados, donde emergen nuevas y terroríficas amenazas y la traición se esconde tras cada sombra. Obsesionado por visiones del colapso Imperialista y la reaparición de su antiguo amor perdido, Paul es absorbido",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/7350f46b-93d0-466e-ada2-17a29655db09/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-604c98e8f69cf3bc8480.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -2541,30 +1210,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Vengadores: Doomsday",
-    "categoria": "Cine",
-    "fecha": "19/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 15:45, 16:15, 17:30, 18:30, 19:30, 20:00, 21:15, 22:15. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harb",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/31e81090-e9e4-4e85-8217-ccb11e0e1221/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-10602509f057289fd8a2.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Vengadores: Doomsday (Infinity Vision)",
-    "categoria": "Cine",
-    "fecha": "19/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 17:00, 18:00, 19:00, 20:45, 21:45, 22:45. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia W",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f8dedeba-a8be-4861-a5be-3a79c6562a10/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-651c5b0812c3fe70db30.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Vermut musical: Toti Torrent Trio",
     "categoria": "Música/Jazz",
     "fecha": "19/12/2026",
@@ -2598,18 +1243,6 @@
     "fuente_url": "https://www.planomato.com/es/terrassa/p/belen-en-el-matagalls-terrassa",
     "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fstock_images%2Ffree-christmas-background_971759-324_20261128_060954.jpg&w=1536&q=60",
     "imagen": "disenos/imagenes/fuente-27e939aeed76e9031e26.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Dune: Parte Tres",
-    "categoria": "Cine",
-    "fecha": "20/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 12:00, 12:05, 15:20, 16:20, 17:10, 17:40, 18:10, 18:40, 19:40, 20:30, 21:00, 21:30, 22:00. De Warner Bros. Pictures y Legendary Pictures nos llega Dune: Part Tres, trilogía épica del cineasta nominado al Oscar Denis Villeneuve que nos lleva a su sorprendente conclusión. Dune: Part Tres está situada casi dos décadas después de que Paul Atreides tomó control de Imperium. Actualmente, Paul, un Emperador desalmado, debe hacer frente a las consecuencias de su reino al llegar los antiguos aliados, donde emergen nuevas y terroríficas amenazas y la traición se esconde tras cada sombra. Obsesionado por visiones del colapso Imperialista y la reaparición de su antiguo amor perdido, Paul es ab",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/7350f46b-93d0-466e-ada2-17a29655db09/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-604c98e8f69cf3bc8480.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -2734,27 +1367,15 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Vengadores: Doomsday",
-    "categoria": "Cine",
-    "fecha": "20/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 12:15, 15:45, 16:15, 17:30, 18:30, 19:30, 20:00, 21:15. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harb",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/31e81090-e9e4-4e85-8217-ccb11e0e1221/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-10602509f057289fd8a2.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Vengadores: Doomsday (Infinity Vision)",
-    "categoria": "Cine",
-    "fecha": "20/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 12:00, 15:25, 17:00, 18:00, 19:00, 20:45, 21:45. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Le",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f8dedeba-a8be-4861-a5be-3a79c6562a10/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-651c5b0812c3fe70db30.jpg",
+    "titulo": "A Grup Vocal – XMAS! Rocks",
+    "categoria": "Música/Jazz",
+    "fecha": "21/12/2026",
+    "lugar": "Terrassa",
+    "descripcion": "Concierto navideño de A Grup Vocal en la Masia Freixa dentro de Terrassa Nadal.",
+    "fuente_nombre": "Planomato Terrassa",
+    "fuente_url": "https://www.planomato.com/es/terrassa/p/a-grup-vocal-xmas-rocks",
+    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fentities%2Fmaxresdefault_20261205_113426.jpg&w=1536&q=60",
+    "imagen": "disenos/imagenes/fuente-7474e62756924da33436.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -2767,18 +1388,6 @@
     "fuente_url": "https://visitaterrassa.cat/agenda-event/activitat-familiar-per-a-infants-de-3-a-10-anys-lajuntament-obre-les-portes-a-la-magia-de-nadal/",
     "imagen_url": "https://visitaterrassa.cat/wp-content/uploads/2026/11/imatge_Ajuntament_Nadal-686x480-1.jpg",
     "imagen": "disenos/imagenes/fuente-107f745496292cfc265b.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Dune: Parte Tres",
-    "categoria": "Cine",
-    "fecha": "21/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 15:20, 16:20, 17:10, 17:40, 18:10, 18:40, 19:40, 20:30, 21:00, 21:30, 22:00. De Warner Bros. Pictures y Legendary Pictures nos llega Dune: Part Tres, trilogía épica del cineasta nominado al Oscar Denis Villeneuve que nos lleva a su sorprendente conclusión. Dune: Part Tres está situada casi dos décadas después de que Paul Atreides tomó control de Imperium. Actualmente, Paul, un Emperador desalmado, debe hacer frente a las consecuencias de su reino al llegar los antiguos aliados, donde emergen nuevas y terroríficas amenazas y la traición se esconde tras cada sombra. Obsesionado por visiones del colapso Imperialista y la reaparición de su antiguo amor perdido, Paul es absorbido por un",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/7350f46b-93d0-466e-ada2-17a29655db09/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-604c98e8f69cf3bc8480.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -2845,30 +1454,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Vengadores: Doomsday",
-    "categoria": "Cine",
-    "fecha": "21/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 15:45, 16:15, 17:30, 18:30, 19:30, 20:00, 21:15. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Le",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/31e81090-e9e4-4e85-8217-ccb11e0e1221/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-10602509f057289fd8a2.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Vengadores: Doomsday (Infinity Vision)",
-    "categoria": "Cine",
-    "fecha": "21/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 17:00, 18:00, 19:00, 20:45, 21:45. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, ",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f8dedeba-a8be-4861-a5be-3a79c6562a10/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-651c5b0812c3fe70db30.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Cicle «Mirades Emergents». Xerrada «Quan el verd estava de moda i matava en secret» a càrrec d’Èlia Batlle. Museu Tèxtil",
     "categoria": "Cultura/Patrimonio",
     "fecha": "22/12/2026",
@@ -2878,18 +1463,6 @@
     "fuente_url": "https://visitaterrassa.cat/agenda-event/cicle-mirades-emergents-xerrada-quan-el-verd-estava-de-moda-i-matava-en-secret-a-carrec-delia-batlle-museu-textil/",
     "imagen_url": "https://visitaterrassa.cat/wp-content/uploads/2026/11/Mirada_emergent_Elia_221226.jpg",
     "imagen": "disenos/imagenes/fuente-5fbcfe91c88ae1f945c3.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Dune: Parte Tres",
-    "categoria": "Cine",
-    "fecha": "22/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 15:20, 16:20, 17:10, 17:40, 18:10, 18:40, 19:40, 20:30, 21:00, 21:30, 22:00. De Warner Bros. Pictures y Legendary Pictures nos llega Dune: Part Tres, trilogía épica del cineasta nominado al Oscar Denis Villeneuve que nos lleva a su sorprendente conclusión. Dune: Part Tres está situada casi dos décadas después de que Paul Atreides tomó control de Imperium. Actualmente, Paul, un Emperador desalmado, debe hacer frente a las consecuencias de su reino al llegar los antiguos aliados, donde emergen nuevas y terroríficas amenazas y la traición se esconde tras cada sombra. Obsesionado por visiones del colapso Imperialista y la reaparición de su antiguo amor perdido, Paul es absorbido por un",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/7350f46b-93d0-466e-ada2-17a29655db09/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-604c98e8f69cf3bc8480.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -2905,42 +1478,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Vengadores: Doomsday",
-    "categoria": "Cine",
-    "fecha": "22/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 15:45, 16:15, 17:30, 18:30, 19:30, 20:00, 21:15. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Le",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/31e81090-e9e4-4e85-8217-ccb11e0e1221/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-10602509f057289fd8a2.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Vengadores: Doomsday (Infinity Vision)",
-    "categoria": "Cine",
-    "fecha": "22/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 17:00, 18:00, 19:00, 20:45, 21:45. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, ",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f8dedeba-a8be-4861-a5be-3a79c6562a10/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-651c5b0812c3fe70db30.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Dune: Parte Tres",
-    "categoria": "Cine",
-    "fecha": "23/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 12:00, 12:05, 15:20, 16:20, 17:10, 17:40, 18:10, 18:40, 19:40, 20:30, 21:00, 21:30, 22:00. De Warner Bros. Pictures y Legendary Pictures nos llega Dune: Part Tres, trilogía épica del cineasta nominado al Oscar Denis Villeneuve que nos lleva a su sorprendente conclusión. Dune: Part Tres está situada casi dos décadas después de que Paul Atreides tomó control de Imperium. Actualmente, Paul, un Emperador desalmado, debe hacer frente a las consecuencias de su reino al llegar los antiguos aliados, donde emergen nuevas y terroríficas amenazas y la traición se esconde tras cada sombra. Obsesionado por visiones del colapso Imperialista y la reaparición de su antiguo amor perdido, Paul es ab",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/7350f46b-93d0-466e-ada2-17a29655db09/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-604c98e8f69cf3bc8480.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Sonya Yoncheva: Christmas in Versalles",
     "categoria": "Cultura/Patrimonio",
     "fecha": "23/12/2026",
@@ -2950,30 +1487,6 @@
     "fuente_url": "https://cinemacatalunya.cat/esdeveniment/sonya-yoncheva-christmas-in-versalles/",
     "imagen_url": "https://cinemacatalunya.cat/wp-content/uploads/2026/12/Versalles-600-x-856-px-2.png",
     "imagen": "disenos/imagenes/fuente-005750b296c5251caa42.png",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Vengadores: Doomsday",
-    "categoria": "Cine",
-    "fecha": "23/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 12:15, 15:45, 16:15, 17:30, 18:30, 19:30, 20:00, 21:15. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harb",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday/HO00003571/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/31e81090-e9e4-4e85-8217-ccb11e0e1221/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-10602509f057289fd8a2.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Vengadores: Doomsday (Infinity Vision)",
-    "categoria": "Cine",
-    "fecha": "23/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 12:00, 17:00, 18:00, 19:00, 20:45, 21:45. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia W",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f8dedeba-a8be-4861-a5be-3a79c6562a10/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-651c5b0812c3fe70db30.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -2989,18 +1502,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Dune: Parte Tres",
-    "categoria": "Cine",
-    "fecha": "24/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 16:00. De Warner Bros. Pictures y Legendary Pictures nos llega Dune: Part Tres, trilogía épica del cineasta nominado al Oscar Denis Villeneuve que nos lleva a su sorprendente conclusión. Dune: Part Tres está situada casi dos décadas después de que Paul Atreides tomó control de Imperium. Actualmente, Paul, un Emperador desalmado, debe hacer frente a las consecuencias de su reino al llegar los antiguos aliados, donde emergen nuevas y terroríficas amenazas y la traición se esconde tras cada sombra. Obsesionado por visiones del colapso Imperialista y la reaparición de su antiguo amor perdido, Paul es absorbido por una conspiración radical, con Chani en el centro del misterio en desarro",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/7350f46b-93d0-466e-ada2-17a29655db09/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-604c98e8f69cf3bc8480.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Fiesta jueves 24 de Diciembre, NOCHEBUENA",
     "categoria": "Deportes/Ocio",
     "fecha": "24/12/2026",
@@ -3010,18 +1511,6 @@
     "fuente_url": "https://zuritoterrassa.com/es/sala-fiestas-born-terrassa/",
     "imagen_url": "https://zuritoterrassa.com/wp-content/uploads/2026/12/Sala-festes-born-terrassa-24-desembre-nit-de-nochebuena-nit-nadal_20261224-480x600.jpg",
     "imagen": "disenos/imagenes/fuente-7cee69b33093cdd659bb.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Vengadores: Doomsday (Infinity Vision)",
-    "categoria": "Cine",
-    "fecha": "24/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 15:45. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey Gramme",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f8dedeba-a8be-4861-a5be-3a79c6562a10/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-651c5b0812c3fe70db30.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -3037,18 +1526,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Dune: Parte Tres",
-    "categoria": "Cine",
-    "fecha": "25/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:50, 22:10. De Warner Bros. Pictures y Legendary Pictures nos llega Dune: Part Tres, trilogía épica del cineasta nominado al Oscar Denis Villeneuve que nos lleva a su sorprendente conclusión. Dune: Part Tres está situada casi dos décadas después de que Paul Atreides tomó control de Imperium. Actualmente, Paul, un Emperador desalmado, debe hacer frente a las consecuencias de su reino al llegar los antiguos aliados, donde emergen nuevas y terroríficas amenazas y la traición se esconde tras cada sombra. Obsesionado por visiones del colapso Imperialista y la reaparición de su antiguo amor perdido, Paul es absorbido por una conspiración radical, con Chani en el centro del misterio en ",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/7350f46b-93d0-466e-ada2-17a29655db09/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-604c98e8f69cf3bc8480.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Fiesta 25 de Diciembre NOCHE DE SAN ESTEBAN",
     "categoria": "Deportes/Ocio",
     "fecha": "25/12/2026",
@@ -3061,30 +1538,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Puedes verlo todo",
-    "categoria": "Cine",
-    "fecha": "25/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 21:30. Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/puedes-verlo-todo/HO00003965/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/6860742e-bfd7-4fba-87a3-ae01d501c01a/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-359dbcdbd52992606f19.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Vengadores: Doomsday (Infinity Vision)",
-    "categoria": "Cine",
-    "fecha": "25/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:00, 21:45. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f8dedeba-a8be-4861-a5be-3a79c6562a10/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-651c5b0812c3fe70db30.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "\"Dives del Jazz\": Laia Porta amb Fredi's Jazz Band",
     "categoria": "Música/Jazz",
     "fecha": "26/12/2026",
@@ -3094,18 +1547,6 @@
     "fuente_url": "https://www.jazzterrassa.org/ca/activitat/dives-del-jazz-laia-porta-amb-fredis-jazz-band",
     "imagen_url": "https://www.jazzterrassa.org/sites/default/files/styles/homepage_slider_1920_x_900_/public/2026-06/Fredi%27sJazzBand26%40XaviAlmirall.jpg?itok=TxbiLhTc",
     "imagen": "disenos/imagenes/fuente-05373259342189666739.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Dune: Parte Tres",
-    "categoria": "Cine",
-    "fecha": "26/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:50, 22:10. De Warner Bros. Pictures y Legendary Pictures nos llega Dune: Part Tres, trilogía épica del cineasta nominado al Oscar Denis Villeneuve que nos lleva a su sorprendente conclusión. Dune: Part Tres está situada casi dos décadas después de que Paul Atreides tomó control de Imperium. Actualmente, Paul, un Emperador desalmado, debe hacer frente a las consecuencias de su reino al llegar los antiguos aliados, donde emergen nuevas y terroríficas amenazas y la traición se esconde tras cada sombra. Obsesionado por visiones del colapso Imperialista y la reaparición de su antiguo amor perdido, Paul es absorbido por una conspiración radical, con Chani en el centro del misterio en ",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/7350f46b-93d0-466e-ada2-17a29655db09/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-604c98e8f69cf3bc8480.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -3133,66 +1574,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Puedes verlo todo",
-    "categoria": "Cine",
-    "fecha": "26/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 17:40, 21:30. Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/puedes-verlo-todo/HO00003965/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/6860742e-bfd7-4fba-87a3-ae01d501c01a/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-359dbcdbd52992606f19.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Vengadores: Doomsday (Infinity Vision)",
-    "categoria": "Cine",
-    "fecha": "26/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:00, 21:45. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f8dedeba-a8be-4861-a5be-3a79c6562a10/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-651c5b0812c3fe70db30.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Dune: Parte Tres",
-    "categoria": "Cine",
-    "fecha": "27/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:50, 22:10. De Warner Bros. Pictures y Legendary Pictures nos llega Dune: Part Tres, trilogía épica del cineasta nominado al Oscar Denis Villeneuve que nos lleva a su sorprendente conclusión. Dune: Part Tres está situada casi dos décadas después de que Paul Atreides tomó control de Imperium. Actualmente, Paul, un Emperador desalmado, debe hacer frente a las consecuencias de su reino al llegar los antiguos aliados, donde emergen nuevas y terroríficas amenazas y la traición se esconde tras cada sombra. Obsesionado por visiones del colapso Imperialista y la reaparición de su antiguo amor perdido, Paul es absorbido por una conspiración radical, con Chani en el centro del misterio en ",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/7350f46b-93d0-466e-ada2-17a29655db09/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-604c98e8f69cf3bc8480.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Puedes verlo todo",
-    "categoria": "Cine",
-    "fecha": "27/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 17:40, 21:30. Treinta y cuatro días antes de ingresar en prisión, la famosa fundadora de Theranos, Elizabeth Holmes, invita a un equipo de rodaje escéptico a documentar cada uno de sus movimientos. Lo que comienza como un retrato íntimo se convierte en un alucinante viaje de tres años.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/puedes-verlo-todo/HO00003965/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/6860742e-bfd7-4fba-87a3-ae01d501c01a/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-359dbcdbd52992606f19.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Vengadores: Doomsday (Infinity Vision)",
-    "categoria": "Cine",
-    "fecha": "27/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:00, 21:45. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f8dedeba-a8be-4861-a5be-3a79c6562a10/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-651c5b0812c3fe70db30.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Xiula. LaFact",
     "categoria": "Cultura/Patrimonio",
     "fecha": "27/12/2026",
@@ -3217,18 +1598,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Dune: Parte Tres",
-    "categoria": "Cine",
-    "fecha": "28/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:50, 22:10. De Warner Bros. Pictures y Legendary Pictures nos llega Dune: Part Tres, trilogía épica del cineasta nominado al Oscar Denis Villeneuve que nos lleva a su sorprendente conclusión. Dune: Part Tres está situada casi dos décadas después de que Paul Atreides tomó control de Imperium. Actualmente, Paul, un Emperador desalmado, debe hacer frente a las consecuencias de su reino al llegar los antiguos aliados, donde emergen nuevas y terroríficas amenazas y la traición se esconde tras cada sombra. Obsesionado por visiones del colapso Imperialista y la reaparición de su antiguo amor perdido, Paul es absorbido por una conspiración radical, con Chani en el centro del misterio en ",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/7350f46b-93d0-466e-ada2-17a29655db09/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-604c98e8f69cf3bc8480.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "SAU, un concert de pel·lícula. LaFACT",
     "categoria": "Cine",
     "fecha": "28/12/2026",
@@ -3241,42 +1610,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Vengadores: Doomsday (Infinity Vision)",
-    "categoria": "Cine",
-    "fecha": "28/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:00, 21:45. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f8dedeba-a8be-4861-a5be-3a79c6562a10/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-651c5b0812c3fe70db30.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA",
-    "categoria": "Cine",
-    "fecha": "29/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 12:45. Termina el año con un final espectacular: BTS LIVE en el cine. El viaje que bate récords sigue adelante, ya que la gira de BTS por Asia, que está haciendo historia, llega a la pantalla grande. Únete a BTS en la gran final de fin de año en Jakarta en diciembre y disfruta de las impresionantes presentaciones y la energía electrizante de la gira de estadios de BTS. No te pierdas la oportunidad de ver BTS WORLD TOUR 'ARIRANG' en todo su esplendor en los cines de todo el mundo.",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/bts-world-tour-arirang-in-jakarta/HO00003918/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/4573592f-57ba-4b86-8c64-d287f0ffc2ef/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-1a9a83e1d14fffa16dbd.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Dune: Parte Tres",
-    "categoria": "Cine",
-    "fecha": "29/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:50, 22:10. De Warner Bros. Pictures y Legendary Pictures nos llega Dune: Part Tres, trilogía épica del cineasta nominado al Oscar Denis Villeneuve que nos lleva a su sorprendente conclusión. Dune: Part Tres está situada casi dos décadas después de que Paul Atreides tomó control de Imperium. Actualmente, Paul, un Emperador desalmado, debe hacer frente a las consecuencias de su reino al llegar los antiguos aliados, donde emergen nuevas y terroríficas amenazas y la traición se esconde tras cada sombra. Obsesionado por visiones del colapso Imperialista y la reaparición de su antiguo amor perdido, Paul es absorbido por una conspiración radical, con Chani en el centro del misterio en ",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/7350f46b-93d0-466e-ada2-17a29655db09/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-604c98e8f69cf3bc8480.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Soulful Christmas. LaFact",
     "categoria": "Cultura/Patrimonio",
     "fecha": "29/12/2026",
@@ -3286,18 +1619,6 @@
     "fuente_url": "https://visitaterrassa.cat/agenda-event/soulful-christmas-lafact/",
     "imagen_url": "https://visitaterrassa.cat/wp-content/uploads/2026/11/soulfulportada-1025x427-1.jpg",
     "imagen": "disenos/imagenes/fuente-778d03995ce0bddb3ce2.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Vengadores: Doomsday (Infinity Vision)",
-    "categoria": "Cine",
-    "fecha": "29/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:00, 21:45. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f8dedeba-a8be-4861-a5be-3a79c6562a10/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-651c5b0812c3fe70db30.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -3325,18 +1646,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Dune: Parte Tres",
-    "categoria": "Cine",
-    "fecha": "30/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:50, 22:10. De Warner Bros. Pictures y Legendary Pictures nos llega Dune: Part Tres, trilogía épica del cineasta nominado al Oscar Denis Villeneuve que nos lleva a su sorprendente conclusión. Dune: Part Tres está situada casi dos décadas después de que Paul Atreides tomó control de Imperium. Actualmente, Paul, un Emperador desalmado, debe hacer frente a las consecuencias de su reino al llegar los antiguos aliados, donde emergen nuevas y terroríficas amenazas y la traición se esconde tras cada sombra. Obsesionado por visiones del colapso Imperialista y la reaparición de su antiguo amor perdido, Paul es absorbido por una conspiración radical, con Chani en el centro del misterio en ",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/dune-parte-tres/HO00003679/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/7350f46b-93d0-466e-ada2-17a29655db09/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-604c98e8f69cf3bc8480.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Pando el mago. LaFact",
     "categoria": "Cultura/Patrimonio",
     "fecha": "30/12/2026",
@@ -3346,18 +1655,6 @@
     "fuente_url": "https://visitaterrassa.cat/agenda-event/pando-el-mago/",
     "imagen_url": "https://visitaterrassa.cat/wp-content/uploads/2026/11/pando-portada.jpg",
     "imagen": "disenos/imagenes/fuente-56f53446f0ad42b4b88b.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Vengadores: Doomsday (Infinity Vision)",
-    "categoria": "Cine",
-    "fecha": "30/12/2026",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:00, 21:45. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f8dedeba-a8be-4861-a5be-3a79c6562a10/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-651c5b0812c3fe70db30.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -3421,18 +1718,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Vengadores: Doomsday (Infinity Vision)",
-    "categoria": "Cine",
-    "fecha": "01/01/2027",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:00, 21:45. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f8dedeba-a8be-4861-a5be-3a79c6562a10/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-651c5b0812c3fe70db30.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Joni Witzi Ensemble Fum! Fum! Jazz!",
     "categoria": "Música/Jazz",
     "fecha": "02/01/2027",
@@ -3454,30 +1739,6 @@
     "fuente_url": "https://visitaterrassa.cat/agenda-event/portes-obertes-al-museu-de-terrassa-2026-3/",
     "imagen_url": "https://visitaterrassa.cat/wp-content/uploads/2026/09/destacat-portes-obertes-2026-3.jpg",
     "imagen": "disenos/imagenes/fuente-4720f40104182aaaa48a.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Vengadores: Doomsday (Infinity Vision)",
-    "categoria": "Cine",
-    "fecha": "02/01/2027",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:00, 21:45. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f8dedeba-a8be-4861-a5be-3a79c6562a10/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-651c5b0812c3fe70db30.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Vengadores: Doomsday (Infinity Vision)",
-    "categoria": "Cine",
-    "fecha": "03/01/2027",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:00, 21:45. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f8dedeba-a8be-4861-a5be-3a79c6562a10/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-651c5b0812c3fe70db30.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -3505,18 +1766,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Vengadores: Doomsday (Infinity Vision)",
-    "categoria": "Cine",
-    "fecha": "04/01/2027",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:00, 21:45. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f8dedeba-a8be-4861-a5be-3a79c6562a10/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-651c5b0812c3fe70db30.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "23a Blues & Boogie Reunion - Cili Marsal · Julio Lobos · Lluís Coloma",
     "categoria": "Música/Jazz",
     "fecha": "05/01/2027",
@@ -3529,18 +1778,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Vengadores: Doomsday (Infinity Vision)",
-    "categoria": "Cine",
-    "fecha": "05/01/2027",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:00, 21:45. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f8dedeba-a8be-4861-a5be-3a79c6562a10/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-651c5b0812c3fe70db30.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "23a Blues & Boogie Reunion - Christian Rannenberg · Marc Ferrer · Lluís Coloma",
     "categoria": "Música/Jazz",
     "fecha": "06/01/2027",
@@ -3550,18 +1787,6 @@
     "fuente_url": "https://www.jazzterrassa.org/ca/activitat/23a-blues-boogie-reunion-christian-rannenberg-marc-ferrer-lluis-coloma",
     "imagen_url": "https://www.jazzterrassa.org/sites/default/files/styles/homepage_slider_1920_x_900_/public/2026-11/CartellXXIIIBluesBoogieReunion2027.jpg?itok=hc5L-5mq",
     "imagen": "disenos/imagenes/fuente-fa88f0eb2274fcfb2a1e.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Vengadores: Doomsday (Infinity Vision)",
-    "categoria": "Cine",
-    "fecha": "06/01/2027",
-    "lugar": "Cinesa Parc Vallès, Terrassa",
-    "descripcion": "Sesiones: 18:00, 21:45. En Vengadores: Doomsday, héroes muy queridos de tres universos distintos se verán arrastrados a una colisión mortal y deberán enfrentarse a una amenaza existencial sin precedentes. La película está dirigida por Anthony y Joe Russo; producida por Kevin Feige, Louis D’Esposito y Jonathan Schwartz; y cuenta con un reparto encabezado por Robert Downey Jr., Chris Evans, Chris Hemsworth, Pedro Pascal, Paul Rudd, Anthony Mackie, Florence Pugh, Vanessa Kirby, Ebon Moss-Bachrach, Wyatt Russell, Channing Tatum, Simu Liu, Ian McKellen, Hayley Atwell, Tom Hiddleston, James Marsden, Patrick Stewart, Joseph Quinn, Sebastian Stan, David Harbour, Letitia Wright, Lewis Pullman, Kelsey",
-    "fuente_nombre": "Cinesa Parc Vallès",
-    "fuente_url": "https://www.cinesa.es/peliculas/vengadores-doomsday-infinity-vision/HO00003791/",
-    "imagen_url": "https://film-cdn.moviexchange.com/api/cdn/release/f8dedeba-a8be-4861-a5be-3a79c6562a10/media/Poster?width=600&height=900",
-    "imagen": "disenos/imagenes/fuente-651c5b0812c3fe70db30.jpg",
     "imagen_origen": "fuente"
   }
 ]
