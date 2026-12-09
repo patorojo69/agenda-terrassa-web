@@ -1,52 +1,14 @@
 [
   {
-    "titulo": "Agost, de Tracy Letts",
+    "titulo": "Circ de l'any",
     "categoria": "Cultura/Patrimonio",
-    "fecha": "08/12/2026",
+    "fecha": "09/12/2026",
     "lugar": "Terrassa",
-    "descripcion": "Comedia dramática de Tracy Letts sobre una familia que se reúne tras la desaparición del padre, dirigida por Toni Garrich y representada por el Grup de Teatre d'Amics de les Arts.",
+    "descripcion": "Espectáculo familiar de circo, malabares, acrobacias, danza y teatro de la Asociación de Circo Tub d'Assaig 7'70.",
     "fuente_nombre": "Planomato Terrassa",
-    "fuente_url": "https://www.planomato.com/es/terrassa/p/agost-tracy-letts-terrassa-203",
-    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fentities%2F978849930490_20261127_045156.jpg&w=1536&q=60",
-    "fecha_fin": "20/12/2026",
-    "imagen": "disenos/imagenes/fuente-2f9adeb5bd8a4e58b372.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Club Kid",
-    "categoria": "Cine",
-    "fecha": "08/12/2026",
-    "lugar": "Terrassa",
-    "descripcion": "Proyección de la comedia dramática 'Club Kid', de Jordan Firstman, en versión doblada al castellano en el Cinema Catalunya de Terrassa.",
-    "fuente_nombre": "Planomato Terrassa",
-    "fuente_url": "https://www.planomato.com/es/terrassa/p/proyeccion-club-kid-terrassa",
-    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fentities%2Fimage-w1280_20261105_005040.jpg&w=1536&q=60",
-    "imagen": "disenos/imagenes/fuente-9a1a2321dba0ff4fc27e.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Parc dels Tions",
-    "categoria": "Cultura/Patrimonio",
-    "fecha": "08/12/2026",
-    "lugar": "Terrassa",
-    "descripcion": "Espacio navideño gratuito con una veintena de tions gigantes de cultura popular, contacontes, talleres familiares y xocolatades populares.",
-    "fuente_nombre": "Planomato Terrassa",
-    "fuente_url": "https://www.planomato.com/es/terrassa/p/parc-dels-tions-terrassa-831",
-    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fimage_20261208_042300.jpg&w=1536&q=60",
-    "fecha_fin": "13/12/2026",
-    "imagen": "disenos/imagenes/fuente-9ea10d297e7b6190543e.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Taller LEGO de Navidad",
-    "categoria": "Cultura/Patrimonio",
-    "fecha": "08/12/2026",
-    "lugar": "Terrassa",
-    "descripcion": "Taller familiar de construcción con piezas LEGO de temática navideña en dos sesiones, con material incluido e inscripción previa.",
-    "fuente_nombre": "Planomato Terrassa",
-    "fuente_url": "https://www.planomato.com/es/terrassa/p/taller-lego-de-navidad-terrassa",
-    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fgeneric%2Fcourses%2F10.jpg&w=1536&q=60",
-    "imagen": "disenos/imagenes/fuente-17e85fb15579a8351ad9.jpg",
+    "fuente_url": "https://www.planomato.com/es/terrassa/p/circ-de-lany-terrassa",
+    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fentities%2Fcirc-pistolet-mans-a-mans-1_20261209_012112.jpg&w=1536&q=60",
+    "imagen": "disenos/imagenes/fuente-933c2219e1088470dc40.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -121,6 +83,18 @@
     "imagen_origen": "ilustracion"
   },
   {
+    "titulo": "Igualdad, diversidad y dignidad: nuevos retos de los derechos humanos",
+    "categoria": "Cultura/Patrimonio",
+    "fecha": "10/12/2026",
+    "lugar": "Terrassa",
+    "descripcion": "Charla sobre igualdad, diversidad y dignidad en el ámbito de los derechos humanos en L'Ateneu Terrassenc.",
+    "fuente_nombre": "Planomato Terrassa",
+    "fuente_url": "https://www.planomato.com/es/terrassa/p/igualdad-diversidad-dignidad-derechos-humanos-terrassa",
+    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fvenues%2FAteneu-SantQuirze_20260626_134829.jpg&w=1536&q=60",
+    "imagen": "disenos/imagenes/fuente-95d768137dc92c3211ab.jpg",
+    "imagen_origen": "fuente"
+  },
+  {
     "titulo": "Jam Vocal. El Cafè de l’Aula",
     "categoria": "Cultura/Patrimonio",
     "fecha": "10/12/2026",
@@ -134,7 +108,7 @@
   },
   {
     "titulo": "La magia del tió en LaFACT",
-    "categoria": "Teatro/Danza",
+    "categoria": "Cultura/Patrimonio",
     "fecha": "10/12/2026",
     "lugar": "Terrassa",
     "descripcion": "Espectáculo navideño infantil 'La magia del tió' en La Factoria Cultural de Terrassa, gratuito y para todas las edades.",
@@ -142,6 +116,18 @@
     "fuente_url": "https://www.planomato.com/es/terrassa/p/la-magia-del-tio-lafact",
     "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fentities%2Fr4xydjbp17tonea_20261207_153017.jpg&w=1536&q=60",
     "imagen": "disenos/imagenes/fuente-c152ccc4bcb02f8495b0.jpg",
+    "imagen_origen": "fuente"
+  },
+  {
+    "titulo": "Lectura de poemes a càrrec dels alumnes del curs Com recitar poesia",
+    "categoria": "Cultura/Patrimonio",
+    "fecha": "10/12/2026",
+    "lugar": "Terrassa",
+    "descripcion": "Lectura de poemas a cargo de los alumnos del curso de recitación de poesía impartido por Josep Pedrals, con entrada libre y gratuita.",
+    "fuente_nombre": "Planomato Terrassa",
+    "fuente_url": "https://www.planomato.com/es/terrassa/p/lectura-poemes-recitacion-poesia-terrasa",
+    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2FComRecitarPoesia.png_20261209_191339.webp&w=1536&q=60",
+    "imagen": "disenos/imagenes/fuente-6faf664cba5db97b76cf.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -217,8 +203,21 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Ballada de Santa Llúcia dels Bastoners de Terrassa",
+    "titulo": "4t Mercat de Nadal de El Corralito",
     "categoria": "Cultura/Patrimonio",
+    "fecha": "11/12/2026",
+    "lugar": "Terrassa",
+    "descripcion": "Mercado de Navidad de artistas y artesanas locales con ilustraciones, cerámica, pintura, joyería y textil, y degustación de vi calent y xocolata desfeta.",
+    "fuente_nombre": "Planomato Terrassa",
+    "fuente_url": "https://www.planomato.com/es/terrassa/p/4t-mercat-nadal-corralito-terrassa",
+    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fgenerated_images%2Ftmp3fst3rjk.jpg&w=1536&q=60",
+    "fecha_fin": "12/12/2026",
+    "imagen": "disenos/imagenes/fuente-cd29c174bc643d666458.jpg",
+    "imagen_origen": "fuente"
+  },
+  {
+    "titulo": "Ballada de Santa Llúcia dels Bastoners de Terrassa",
+    "categoria": "Teatro/Danza",
     "fecha": "11/12/2026",
     "lugar": "Terrassa",
     "descripcion": "Bailada de Santa Llúcia a cargo de los Bastoners de Terrassa en la Plaça Vella.",
@@ -227,6 +226,17 @@
     "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fvenues%2FIMG_0772_20260716_223503.JPG&w=1536&q=60",
     "imagen": "disenos/imagenes/fuente-d26a1b1cbae6b45c15d3.jpg",
     "imagen_origen": "fuente"
+  },
+  {
+    "titulo": "Exploradors de la dansa",
+    "categoria": "Teatro/Danza",
+    "fecha": "11/12/2026",
+    "lugar": "Terrassa",
+    "descripcion": "LaFACT proposa també Exploradors de la dansa, un programa pedagògic orientat a l'alumnat de primària. L'objectiu és posar en contacte els alumnes amb tots els aspectes que intervenen en la producció de “El Trencanous”. Els alumnes coneixen la història, el vestuari, els aspectes tècnics com la il·luminació i l’escenografia, assisteixen a un assaig i participen fent una coreografia. El taller finalitza amb una funció escolar d’una part de l’espectacle per a totes les escoles participants. Enguany tindrà lloc el divendres 11 de desembre.",
+    "fuente_nombre": "Diari de Terrassa",
+    "fuente_url": "https://www.diarideterrassa.com/cultura-i-espectacles/el-trencanous-arriba-a-terrassa-aquest-cap-de-setmana.html",
+    "imagen": "disenos/imagenes/evento-c9e97109b8d60c9232be.svg",
+    "imagen_origen": "ilustracion"
   },
   {
     "titulo": "Gorka Benítez Quartet. Nova Jazz Cava",
@@ -242,7 +252,7 @@
   },
   {
     "titulo": "La magia del tió en LaFACT",
-    "categoria": "Cultura/Patrimonio",
+    "categoria": "Teatro/Danza",
     "fecha": "11/12/2026",
     "lugar": "Terrassa",
     "descripcion": "Espectáculo navideño de teatro y títeres protagonizado por personas con discapacidad intelectual de LaFACT, con la construcción de un tió como recuerdo.",
@@ -303,7 +313,7 @@
   },
   {
     "titulo": "Son de Cajón - Tributo a Estopa, Delinqüentes y Kiko Veneno",
-    "categoria": "Música/Jazz",
+    "categoria": "Cultura/Patrimonio",
     "fecha": "11/12/2026",
     "lugar": "Terrassa",
     "descripcion": "Concierto tributo de Son de Cajón con canciones de Estopa, Delinqüents y Kiko Veneno en la Sala Ball Vallès.",
@@ -456,6 +466,18 @@
     "fuente_url": "https://visitaterrassa.cat/agenda-event/el-trencanous-2026-lafact/",
     "imagen_url": "https://visitaterrassa.cat/wp-content/uploads/2026/02/trenca-portada-1025x427-1.jpg",
     "imagen": "disenos/imagenes/fuente-5b63050a32ce6fb20d11.jpg",
+    "imagen_origen": "fuente"
+  },
+  {
+    "titulo": "Feria de comercio navideño y muestra de artesanía",
+    "categoria": "Cultura/Patrimonio",
+    "fecha": "12/12/2026",
+    "lugar": "Terrassa",
+    "descripcion": "Feria de comercio navideño y muestra de artesanía con talleres en la Avinguda de Béjar de Terrassa.",
+    "fuente_nombre": "Planomato Terrassa",
+    "fuente_url": "https://www.planomato.com/es/terrassa/p/feria-comercio-navideno-artesania-terrassa",
+    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fgeneric%2Fgeneral%2F9.jpg&w=1536&q=60",
+    "imagen": "disenos/imagenes/fuente-30047356d1204173d17b.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -662,6 +684,31 @@
     "imagen_origen": "fuente"
   },
   {
+    "titulo": "Guarnim de Nadal la sala infantil!",
+    "categoria": "Cultura/Patrimonio",
+    "fecha": "14/12/2026",
+    "lugar": "Terrassa",
+    "descripcion": "Actividad infantil en la que los niños de la sala infantil decoran la biblioteca con adornos navideños hechos a mano.",
+    "fuente_nombre": "Planomato Terrassa",
+    "fuente_url": "https://www.planomato.com/es/terrassa/p/guarnim-de-nadal-sala-infantil-terrassa",
+    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fvenues%2F29669a88-3772-41ce-9b0a-81bf063e07f3_20261205_042010.jpg&w=1536&q=60",
+    "fecha_fin": "24/12/2026",
+    "imagen": "disenos/imagenes/fuente-2739564361525a7299cf.jpg",
+    "imagen_origen": "fuente"
+  },
+  {
+    "titulo": "Taller de ciberseguridad",
+    "categoria": "Cultura/Patrimonio",
+    "fecha": "14/12/2026",
+    "lugar": "Terrassa",
+    "descripcion": "Taller sobre ciberseguridad celebrado en la Biblioteca Districte 2 de Terrassa.",
+    "fuente_nombre": "Planomato Terrassa",
+    "fuente_url": "https://www.planomato.com/es/terrassa/p/taller-ciberseguridad-terrassa",
+    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fvenues%2F29669a88-3772-41ce-9b0a-81bf063e07f3_20261205_042010.jpg&w=1536&q=60",
+    "imagen": "disenos/imagenes/fuente-2739564361525a7299cf.jpg",
+    "imagen_origen": "fuente"
+  },
+  {
     "titulo": "Taller de Nadal: Crea la teva corona nadalenca",
     "categoria": "Cultura/Patrimonio",
     "fecha": "14/12/2026",
@@ -697,6 +744,18 @@
     "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fvenues%2F29669a88-3772-41ce-9b0a-81bf063e07f3_20261205_042010.jpg&w=1536&q=60",
     "fecha_fin": "05/01/2027",
     "imagen": "disenos/imagenes/fuente-2739564361525a7299cf.jpg",
+    "imagen_origen": "fuente"
+  },
+  {
+    "titulo": "Concierto de Navidad",
+    "categoria": "Música/Jazz",
+    "fecha": "15/12/2026",
+    "lugar": "Terrassa",
+    "descripcion": "Concierto navideño celebrado en el Casal Anna Murià de Terrassa dentro de la agenda navideña de la ciudad.",
+    "fuente_nombre": "Planomato Terrassa",
+    "fuente_url": "https://www.planomato.com/es/terrassa/p/concierto-navidano-terrassa",
+    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fgeneric%2Fconcerts%2F4.jpg&w=1536&q=60",
+    "imagen": "disenos/imagenes/fuente-f33575d5369e307abda8.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -895,7 +954,7 @@
   },
   {
     "titulo": "Proyección de 'Fargo', de los hermanos Coen",
-    "categoria": "Cultura/Patrimonio",
+    "categoria": "Cine",
     "fecha": "17/12/2026",
     "lugar": "Terrassa",
     "descripcion": "Proyección de la película 'Fargo' de los hermanos Coen, en versión original subtitulada en castellano, dentro del ciclo de Filmoteca.",
@@ -954,8 +1013,20 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Cicle Gaudí: L'olivia i el terratrèmol invisible. Irene Iborra",
+    "titulo": "Belén viviente Les Arenes",
     "categoria": "Cultura/Patrimonio",
+    "fecha": "18/12/2026",
+    "lugar": "Terrassa",
+    "descripcion": "Belén viviente celebrado en la parroquia de Santa Maria de Les Arenes de Terrassa.",
+    "fuente_nombre": "Planomato Terrassa",
+    "fuente_url": "https://www.planomato.com/es/terrassa/p/belen-viviente-les-arenes-terrassa",
+    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fgeneric%2Fgeneral%2F3.jpg&w=1536&q=60",
+    "imagen": "disenos/imagenes/fuente-1d42f5714fcd2079020d.jpg",
+    "imagen_origen": "fuente"
+  },
+  {
+    "titulo": "Cicle Gaudí: L'olivia i el terratrèmol invisible. Irene Iborra",
+    "categoria": "Cine",
     "fecha": "18/12/2026",
     "lugar": "Terrassa",
     "descripcion": "Proyección de la película de animación 'L'Olivia i el terratrèmol invisible', de Irene Iborra, dentro del ciclo Gaudí.",
@@ -1087,6 +1158,18 @@
     "imagen_origen": "fuente"
   },
   {
+    "titulo": "El inventor de ilusiones con Enric Magoo",
+    "categoria": "Cultura/Patrimonio",
+    "fecha": "19/12/2026",
+    "lugar": "Terrassa",
+    "descripcion": "Espectáculo de magia e ilusionismo infantil 'El inventor de ilusiones' a cargo de Enric Magoo en el Teatre Alegria.",
+    "fuente_nombre": "Planomato Terrassa",
+    "fuente_url": "https://www.planomato.com/es/terrassa/p/el-inventor-de-ilusiones-enric-magoo-terrassa",
+    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fentities%2FPer-cap%25C3%25A7alera_20261209_175244.jpg&w=1536&q=60",
+    "imagen": "disenos/imagenes/fuente-ba60130f941d93e602fa.jpg",
+    "imagen_origen": "fuente"
+  },
+  {
     "titulo": "El último domingo de marzo: Magia de cerca con Paco Agrado",
     "categoria": "Cultura/Patrimonio",
     "fecha": "19/12/2026",
@@ -1148,6 +1231,18 @@
     "imagen_origen": "fuente"
   },
   {
+    "titulo": "Mercado de Navidad de El Vapor",
+    "categoria": "Cultura/Patrimonio",
+    "fecha": "19/12/2026",
+    "lugar": "Terrassa",
+    "descripcion": "Mercado navideño gratuito de El Vapor en la calle Josep Trueta de Terrassa, con horario de 11:00 a 20:00.",
+    "fuente_nombre": "Planomato Terrassa",
+    "fuente_url": "https://www.planomato.com/es/terrassa/p/mercado-navidad-el-vapor-terrassa",
+    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fstock_images%2Fcrowd-street-by-market-stalls_1627937-4_20260202_122157.jpg&w=1536&q=60",
+    "imagen": "disenos/imagenes/fuente-c2cf6dca3d22f1a3d873.jpg",
+    "imagen_origen": "fuente"
+  },
+  {
     "titulo": "NO NAME (I LOVE 90'S)",
     "categoria": "Música/Jazz",
     "fecha": "19/12/2026",
@@ -1180,8 +1275,8 @@
     "fuente_nombre": "JazzTerrassa / Nova Jazz Cava",
     "fuente_url": "https://www.jazzterrassa.org/ca/activitat/oriol-valles-quartet-manteca-abstracta-0",
     "imagen_url": "https://www.jazzterrassa.org/sites/default/files/styles/homepage_slider_1920_x_900_/public/2026-07/OriolVall%C3%A8s26.jpg?itok=i61gtpFN",
-    "imagen": "disenos/imagenes/evento-15baf6482c6636270fdc.svg",
-    "imagen_origen": "ilustracion"
+    "imagen": "disenos/imagenes/fuente-188daee8be2f53fc33c7.jpg",
+    "imagen_origen": "fuente"
   },
   {
     "titulo": "Ruta cinematográfica: Parc Audiovisual y Hospital del Tórax",
@@ -1220,6 +1315,18 @@
     "imagen_origen": "fuente"
   },
   {
+    "titulo": "Un Quart de Banda",
+    "categoria": "Música/Jazz",
+    "fecha": "19/12/2026",
+    "lugar": "Terrassa",
+    "descripcion": "Concierto de la Banda de Terrassa con repertorio histórico y directores invitados para celebrar sus 25 años en el Teatre Principal.",
+    "fuente_nombre": "Planomato Terrassa",
+    "fuente_url": "https://www.planomato.com/es/terrassa/p/un-quart-de-banda-terrassa",
+    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fentities%2F13_Un-quart-de-banda_20261209_175233.jpg&w=1536&q=60",
+    "imagen": "disenos/imagenes/fuente-475d380d8ead6ccd8c0b.jpg",
+    "imagen_origen": "fuente"
+  },
+  {
     "titulo": "Vermut musical: Toti Torrent Trio",
     "categoria": "Música/Jazz",
     "fecha": "19/12/2026",
@@ -1233,7 +1340,7 @@
   },
   {
     "titulo": "Acte central de la campanya Cap infant sense joguina",
-    "categoria": "Música/Jazz",
+    "categoria": "Cultura/Patrimonio",
     "fecha": "20/12/2026",
     "lugar": "Terrassa",
     "descripcion": "Acto central de la campaña solidaria Cap infant sense joguina de Creu Roja Terrassa, con actividades infantiles, cultura popular, música y magia en la plaza de la Torre del Palau.",
@@ -1256,18 +1363,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "El Cant de la Sibil·la",
-    "categoria": "Música/Jazz",
-    "fecha": "20/12/2026",
-    "lugar": "Terrassa",
-    "descripcion": "Espectáculo musical con música coral de raíz histórica, con Gemma Humet y el Cor Montserrat, dentro del ciclo de El Cant de la Sibil·la.",
-    "fuente_nombre": "Planomato Terrassa",
-    "fuente_url": "https://www.planomato.com/es/terrassa/p/el-cant-de-la-sibilla-terrassa",
-    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fentities%2F01-cartell-Cant-de-la-Sibilla-color_20261205_041809.jpg&w=1536&q=60",
-    "imagen": "disenos/imagenes/fuente-d852c81a58281c991a90.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "El Cant de la Sibil·la. Seu d’Ègara, Església de Sant Pere",
     "categoria": "Cultura/Patrimonio",
     "fecha": "20/12/2026",
@@ -1277,31 +1372,6 @@
     "fuente_url": "https://visitaterrassa.cat/agenda-event/el-cant-de-la-sibilla-seu-degara-esglesia-de-sant-pere-2/",
     "imagen_url": "https://visitaterrassa.cat/wp-content/uploads/2026/09/Material-grafic-arts-esceniques-2-semestre-2026-7.jpg",
     "imagen": "disenos/imagenes/fuente-531f12f789468e859bef.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Exposició de pessebres",
-    "categoria": "Cultura/Patrimonio",
-    "fecha": "20/12/2026",
-    "lugar": "Terrassa",
-    "descripcion": "Exposición de pesebres navideños en la sala de actos de Cal Sitges hasta el 10 de enero.",
-    "fuente_nombre": "Planomato Terrassa",
-    "fuente_url": "https://www.planomato.com/es/terrassa/p/exposicio-pessebres-cal-sitges-terrassa",
-    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2F20261220_Exposicio_Pessebres_20261205_164226.jpeg&w=1536&q=60",
-    "fecha_fin": "10/01/2027",
-    "imagen": "disenos/imagenes/fuente-042fac72589198f4958a.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Gran Gala de Magia",
-    "categoria": "Cultura/Patrimonio",
-    "fecha": "20/12/2026",
-    "lugar": "Terrassa",
-    "descripcion": "Gran gala de ilusionismo con grandes ilusiones, manipulación, clown y participación del público, con Àlex Gilabert como maestro de ceremonias.",
-    "fuente_nombre": "Planomato Terrassa",
-    "fuente_url": "https://www.planomato.com/es/terrassa/p/gran-gala-de-magia-terrassa",
-    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fstock_images%2Fmagician-hat-light-rays-from-black-top-hat-with-red-ribbon-magic-wand-red-curtain_188237-1565_20261127_010842.jpg&w=1536&q=60",
-    "imagen": "disenos/imagenes/fuente-3540a00595a0da945775.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -1326,18 +1396,6 @@
     "fuente_url": "https://visitaterrassa.cat/agenda-event/presentacio-del-projecte-plantes-prohibides-de-palestina-i-taller-de-brodat-tradicional-palesti-tatris-a-carrec-direne-pe-museu-textil/",
     "imagen_url": "https://visitaterrassa.cat/wp-content/uploads/2026/11/Taller_Tatris_Nit26-e1793970656398.jpg",
     "imagen": "disenos/imagenes/fuente-f06db21fe30b6f559b20.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Presentación de 'El llibre dels ImPOLssibles' y taller de magia",
-    "categoria": "Cultura/Patrimonio",
-    "fecha": "20/12/2026",
-    "lugar": "Terrassa",
-    "descripcion": "Presentación del libro de juegos de magia 'El llibre dels ImPOLssibles' a cargo del mago Màgic Pol, con un taller de magia para aprender trucos sencillos.",
-    "fuente_nombre": "Planomato Terrassa",
-    "fuente_url": "https://www.planomato.com/es/terrassa/p/presentacion-libro-magia-terrassa",
-    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fentities%2FTEATRE-BARCELONA-Magic-Pol-1100x733_20260903_154154.png&w=1536&q=60",
-    "imagen": "disenos/imagenes/fuente-419c5535b77195baea2c.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -1389,19 +1447,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Fes el teu propi tió de Nadal",
-    "categoria": "Cultura/Patrimonio",
-    "fecha": "21/12/2026",
-    "lugar": "Terrassa",
-    "descripcion": "Taller familiar navideño en el que los participantes recogen un recortable del Tió de Nadal y lo crean paso a paso.",
-    "fuente_nombre": "Planomato Terrassa",
-    "fuente_url": "https://www.planomato.com/es/terrassa/p/fes-el-teu-prop-i-tio-de-nadal-terrassa",
-    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fa7f8ba70-f597-adaf-dc7f-445908652b36_20261205_124354.jpg&w=1536&q=60",
-    "fecha_fin": "23/12/2026",
-    "imagen": "disenos/imagenes/fuente-f80781f2a7ec20304723.png",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Fiesta Tardeo 21 de Diciembre",
     "categoria": "Deportes/Ocio",
     "fecha": "21/12/2026",
@@ -1411,44 +1456,6 @@
     "fuente_url": "https://zuritoterrassa.com/es/sala-fiestas-born-terrassa/",
     "imagen_url": "https://zuritoterrassa.com/wp-content/uploads/2026/11/sala-festes-born-aniversari-terrassa-vespreig-tardeo-professors_20261221-480x679.jpg",
     "imagen": "disenos/imagenes/fuente-1f70c5b2e45bf58d772b.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Gimcana: Anatol Lapifia?",
-    "categoria": "Cultura/Patrimonio",
-    "fecha": "21/12/2026",
-    "lugar": "Terrassa",
-    "descripcion": "Gimcana navideña familiar Anatol Lapifia? en la Biblioteca Districte 2 de Terrassa.",
-    "fuente_nombre": "Planomato Terrassa",
-    "fuente_url": "https://www.planomato.com/es/terrassa/p/gimcana-anatol-lapifia-terrassa",
-    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2F43986b66-0338-7775-084d-33242eef43a9_20261205_125331.jpg&w=1536&q=60",
-    "fecha_fin": "05/01/2027",
-    "imagen": "disenos/imagenes/fuente-0b569fb8cac2514df704.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "L'Ajuntament obre les portes a la màgia de Nadal",
-    "categoria": "Cultura/Patrimonio",
-    "fecha": "21/12/2026",
-    "lugar": "Terrassa",
-    "descripcion": "Recorrido navideño familiar para niños de 3 a 10 años en el Ayuntamiento de Terrassa, con las tradiciones navideñas de la ciudad narradas por la guía Quitèria Tarragó.",
-    "fuente_nombre": "Planomato Terrassa",
-    "fuente_url": "https://www.planomato.com/es/terrassa/p/l-ajuntament-obre-les-portes-a-la-magia-de-nadal",
-    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fimatge_Ajuntament_Nadal-686x480-1_20261205_104229.jpg&w=1536&q=60",
-    "fecha_fin": "30/12/2026",
-    "imagen": "disenos/imagenes/fuente-bb0722c6b8cc0f69b079.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Sopar de joves",
-    "categoria": "Cultura/Patrimonio",
-    "fecha": "21/12/2026",
-    "lugar": "Terrassa",
-    "descripcion": "Sesión de Sopar de joves en la Sala Polivalent de Tavèrnoles, en Terrassa.",
-    "fuente_nombre": "Planomato Terrassa",
-    "fuente_url": "https://www.planomato.com/es/terrassa/p/sopar-de-joves-tavernoles-terrassa",
-    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fgeneric%2Fgeneral%2F8.jpg&w=1536&q=60",
-    "imagen": "disenos/imagenes/fuente-6d12f4c0ec6a322bcf43.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -1808,6 +1815,18 @@
     "fuente_url": "https://www.jazzterrassa.org/ca/activitat/nil-nieto-trio-sebastian-noren-jam-session",
     "imagen_url": "https://www.jazzterrassa.org/sites/default/files/styles/homepage_slider_1920_x_900_/public/2025-01/NilNieto.jpeg?itok=aj3kKt8F",
     "imagen": "disenos/imagenes/fuente-490ef2745abce83021da.jpg",
+    "imagen_origen": "fuente"
+  },
+  {
+    "titulo": "Blister Quartet \"Like Sonny\"",
+    "categoria": "Música/Jazz",
+    "fecha": "08/01/2027",
+    "lugar": "Nova Jazz Cava",
+    "descripcion": "",
+    "fuente_nombre": "JazzTerrassa / Nova Jazz Cava",
+    "fuente_url": "https://www.jazzterrassa.org/ca/activitat/blister-quartet-sonny",
+    "imagen_url": "https://www.jazzterrassa.org/sites/default/files/styles/homepage_slider_1920_x_900_/public/2026-11/BlisterQuartet.jpg?itok=enSThsw9",
+    "imagen": "disenos/imagenes/fuente-0f148ed9c8d8980880f2.jpg",
     "imagen_origen": "fuente"
   }
 ]
