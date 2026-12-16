@@ -36,6 +36,31 @@
     "imagen_origen": "fuente"
   },
   {
+    "titulo": "Calendario de Adviento",
+    "categoria": "Cultura/Patrimonio",
+    "fecha": "16/12/2026",
+    "lugar": "Terrassa",
+    "descripcion": "Calendario de Adviento gratuito para niños en el MNACTEC de Terrassa.",
+    "fuente_nombre": "Planomato Terrassa",
+    "fuente_url": "https://www.planomato.com/es/terrassa/p/calendario-de-adviento-mnactec-terrassa",
+    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fvenues%2Fdefault_20261001_032856.jpg&w=1536&q=60",
+    "fecha_fin": "24/12/2026",
+    "imagen": "disenos/imagenes/fuente-37cf8dba7289d3a9ba74.jpg",
+    "imagen_origen": "fuente"
+  },
+  {
+    "titulo": "Calendario de Adviento en las bibliotecas",
+    "categoria": "Cultura/Patrimonio",
+    "fecha": "16/12/2026",
+    "lugar": "Terrassa",
+    "descripcion": "Actividad gratuita de Navidad para niños de 4 a 12 años en las bibliotecas de Terrassa, incluida la Biblioteca Central.",
+    "fuente_nombre": "Planomato Terrassa",
+    "fuente_url": "https://www.planomato.com/es/terrassa/p/calendario-adviento-bibliotecas-terrassa-987",
+    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fvenues%2Ftmpzhtfcqp9.jpg&w=1536&q=60",
+    "imagen": "disenos/imagenes/fuente-9435a8d4184c9eb25e85.jpg",
+    "imagen_origen": "fuente"
+  },
+  {
     "titulo": "Cantem amb el Nico: Nadal ja és aquí!",
     "categoria": "Cultura/Patrimonio",
     "fecha": "16/12/2026",
@@ -156,6 +181,18 @@
     "imagen_origen": "fuente"
   },
   {
+    "titulo": "Jornada participativa del programa Sempre Acompanyats contra la soledad",
+    "categoria": "Cultura/Patrimonio",
+    "fecha": "16/12/2026",
+    "lugar": "Terrassa",
+    "descripcion": "Jornada participativa con coloquio, dinámica musical y actuación por el Día Internacional contra la soledad no deseadada.",
+    "fuente_nombre": "Planomato Terrassa",
+    "fuente_url": "https://www.planomato.com/es/terrassa/p/jornada-participativa-sempre-acompanyats-terrassa",
+    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fvenues%2Farticulos-691182_20261105_030549.jpg&w=1536&q=60",
+    "imagen": "disenos/imagenes/fuente-82b7a0282d61f9af1861.jpg",
+    "imagen_origen": "fuente"
+  },
+  {
     "titulo": "Josep Maria de Sagarra, un escriptor extraordinari",
     "categoria": "Cultura/Patrimonio",
     "fecha": "16/12/2026",
@@ -243,7 +280,7 @@
   },
   {
     "titulo": "Torneo de voleibol - Fiesta de Navidad ESEIAAT",
-    "categoria": "Deportes/Ocio",
+    "categoria": "Cultura/Patrimonio",
     "fecha": "16/12/2026",
     "lugar": "Terrassa",
     "descripcion": "Torneo de voleibol por equipos de 6 a 8 personas dentro de la Fiesta de Navidad de la ESEIAAT.",
@@ -291,7 +328,7 @@
   },
   {
     "titulo": "Actuación del Coro y rondalla del Centro Aragonés de Terrassa",
-    "categoria": "Música/Jazz",
+    "categoria": "Cultura/Patrimonio",
     "fecha": "17/12/2026",
     "lugar": "Terrassa",
     "descripcion": "Actuación del coro y rondalla del Centro Aragonés de Terrassa en el Atri de l'Ajuntament.",
@@ -315,7 +352,7 @@
   },
   {
     "titulo": "Cantantes del Ayuntamiento",
-    "categoria": "Música/Jazz",
+    "categoria": "Cultura/Patrimonio",
     "fecha": "17/12/2026",
     "lugar": "Terrassa",
     "descripcion": "Actuación de los Cantantes del Ayuntamiento en el Atri de l'Ajuntament de Terrassa.",
@@ -351,7 +388,7 @@
   },
   {
     "titulo": "Coral Institut Torre del Palau",
-    "categoria": "Cultura/Patrimonio",
+    "categoria": "Música/Jazz",
     "fecha": "17/12/2026",
     "lugar": "Terrassa",
     "descripcion": "Actuación coral navideña de la Coral Institut Torre del Palau en el Atri de l'Ajuntament, dentro del Cicle Sons de Nadal.",
@@ -455,6 +492,18 @@
     "fuente_url": "https://www.planomato.com/es/terrassa/p/belenes-vecinos-les-fonts-terrassa",
     "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fstock_images%2Fwinter-garden_1150964-84520_20261206_021732.jpg&w=1536&q=60",
     "imagen": "disenos/imagenes/fuente-2c6e6833c4ca44dd209f.jpg",
+    "imagen_origen": "fuente"
+  },
+  {
+    "titulo": "Nadales del alumnado de la Escola Ramón y Cajal",
+    "categoria": "Cultura/Patrimonio",
+    "fecha": "17/12/2026",
+    "lugar": "Terrassa",
+    "descripcion": "Canto de villancicos por el alumnado de la Escola Ramón y Cajal en el local de l'AV Barri Universitari.",
+    "fuente_nombre": "Planomato Terrassa",
+    "fuente_url": "https://www.planomato.com/es/terrassa/p/nadales-alumnado-escola-ramon-y-cajal-terrassa",
+    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fgeneric%2Fgeneral%2F4.jpg&w=1536&q=60",
+    "imagen": "disenos/imagenes/fuente-2701a92a69e0dd61c17a.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -567,7 +616,7 @@
   },
   {
     "titulo": "Agost, de Tracy Letts",
-    "categoria": "Teatro/Danza",
+    "categoria": "Cultura/Patrimonio",
     "fecha": "18/12/2026",
     "lugar": "Terrassa",
     "descripcion": "Comedia dramática de Tracy Letts sobre una familia que se reúne tras la desaparición del padre, dirigida por Toni Garrich y representada por el Grup de Teatre d'Amics de les Arts.",
@@ -784,6 +833,18 @@
     "imagen_origen": "fuente"
   },
   {
+    "titulo": "Llibre a llibre: Papallones negres",
+    "categoria": "Cultura/Patrimonio",
+    "fecha": "18/12/2026",
+    "lugar": "Terrassa",
+    "descripcion": "Sesión de lectura colectiva del grupo 'Llibre a llibre' para comentar la novela 'Papallones negres', de Priscilla Morris.",
+    "fuente_nombre": "Planomato Terrassa",
+    "fuente_url": "https://www.planomato.com/es/terrassa/p/llibre-a-llibre-papallones-negres",
+    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fentities%2Fwww-001006524385454-00_20261216_174009.jpg&w=1536&q=60",
+    "imagen": "disenos/imagenes/fuente-479358f1ccc01ebbff6d.jpg",
+    "imagen_origen": "fuente"
+  },
+  {
     "titulo": "Orfeó Joventut Terrassenca",
     "categoria": "Música/Jazz",
     "fecha": "18/12/2026",
@@ -892,20 +953,8 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Actuación coral de Coral 2000",
-    "categoria": "Cultura/Patrimonio",
-    "fecha": "19/12/2026",
-    "lugar": "Terrassa",
-    "descripcion": "Actuación de la agrupación coral Coral 2000 en la Plaça de la Torre del Palau de Terrassa.",
-    "fuente_nombre": "Planomato Terrassa",
-    "fuente_url": "https://www.planomato.com/es/terrassa/p/actuacion-coral-coral-2000-terrassa",
-    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fgenerated_images%2Ftmpq57zizdx.jpg&w=1536&q=60",
-    "imagen": "disenos/imagenes/fuente-194ef0e8b6b66b1c6759.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Baile de sardanas por Navidad",
-    "categoria": "Teatro/Danza",
+    "categoria": "Cultura/Patrimonio",
     "fecha": "19/12/2026",
     "lugar": "Terrassa",
     "descripcion": "Baile tradicional de sardanas con temática navideña en la Plaça de la Torre del Palau.",
@@ -941,7 +990,7 @@
   },
   {
     "titulo": "Canto de corales y villancicos",
-    "categoria": "Música/Jazz",
+    "categoria": "Cultura/Patrimonio",
     "fecha": "19/12/2026",
     "lugar": "Terrassa",
     "descripcion": "Actuación coral de villancicos navideños a cargo del Cor Montserrat en Atri de l'Ajuntament.",
@@ -949,18 +998,6 @@
     "fuente_url": "https://www.planomato.com/es/terrassa/p/canto-de-corales-y-villancicos-cor-montserrat-terrassa",
     "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fentities%2FCor-Montserrat-1-e1706521698454_20261213_053141.jpg&w=1536&q=60",
     "imagen": "disenos/imagenes/fuente-36a332122cf9ae1e9289.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Concert de Nadal de l'Schola Cantorum",
-    "categoria": "Música/Jazz",
-    "fecha": "19/12/2026",
-    "lugar": "Terrassa",
-    "descripcion": "Concierto navideño de la Schola Cantorum de Terrassa en la iglesia de Sant Andreu, con entrada gratuita y taquilla inversa.",
-    "fuente_nombre": "Planomato Terrassa",
-    "fuente_url": "https://www.planomato.com/es/terrassa/p/concert-de-nadal-schola-cantorum-terrassa",
-    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fesglesia_20261213_070650.jpg&w=1536&q=60",
-    "imagen": "disenos/imagenes/fuente-dd464c7f0e92645f7caa.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -1000,18 +1037,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Ensayo de la recepción del Águila en el Xiu-Xiu",
-    "categoria": "Cultura/Patrimonio",
-    "fecha": "19/12/2026",
-    "lugar": "Terrassa",
-    "descripcion": "Ensayo de la comparsa El Águila para la recepción del Xiu-Xiu en el Raval de Montserrat de Terrassa.",
-    "fuente_nombre": "Planomato Terrassa",
-    "fuente_url": "https://www.planomato.com/es/terrassa/p/ensayo-recepcion-aguila-xiu-xiu-terrassa",
-    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fvenues%2F3198348101_db9188f006_b_20260902_132759.jpg&w=1536&q=60",
-    "imagen": "disenos/imagenes/fuente-b768f48361615a10bc6d.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Explora 0-6",
     "categoria": "Cultura/Patrimonio",
     "fecha": "19/12/2026",
@@ -1036,6 +1061,18 @@
     "imagen_origen": "fuente"
   },
   {
+    "titulo": "Festival de Nadal VIP Dance Studio",
+    "categoria": "Teatro/Danza",
+    "fecha": "19/12/2026",
+    "lugar": "Terrassa",
+    "descripcion": "Festival de Navidad de danza de VIP Dance Studio en LaFACT, con sesiones de danza navideña.",
+    "fuente_nombre": "Planomato Terrassa",
+    "fuente_url": "https://www.planomato.com/es/terrassa/p/festival-de-nadal-vip-dance-studio",
+    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fvenues%2Fauditori_3web_20260626_121247.jpg&w=1536&q=60",
+    "imagen": "disenos/imagenes/fuente-8897f64dfdc67d9b3752.jpg",
+    "imagen_origen": "fuente"
+  },
+  {
     "titulo": "Fiesta de Navidad",
     "categoria": "Cultura/Patrimonio",
     "fecha": "19/12/2026",
@@ -1048,28 +1085,15 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Ganàpia i Cigronet",
+    "titulo": "Hacemos cagar el Tió en Can Palet",
     "categoria": "Cultura/Patrimonio",
     "fecha": "19/12/2026",
     "lugar": "Terrassa",
-    "descripcion": "Espectáculo navideño de los vecinos del Casal de Sant Pere, versión terrassana de 'Los Pastorets', con la tradición de las cartas de los Reyes.",
+    "descripcion": "Actividad infantil de cultura popular para hacer cagar el Tió en el casal de Can Palet.",
     "fuente_nombre": "Planomato Terrassa",
-    "fuente_url": "https://www.planomato.com/es/terrassa/p/ganapia-i-cigronet-terrassa",
-    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fentities%2Fcaptura-de-pantalla-2023-11-30-a-les-16.58.53_20261205_112813.jpg&w=1536&q=60",
-    "fecha_fin": "03/01/2027",
-    "imagen": "disenos/imagenes/fuente-c7ff7f01ccb3563c2d75.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Hacemos cagar el Tió en el Mercat de Sant Pere",
-    "categoria": "Cultura/Patrimonio",
-    "fecha": "19/12/2026",
-    "lugar": "Terrassa",
-    "descripcion": "Actividad infantil tradicional de Navidad en la que los niños hacen cagar el Tió en el Mercat de Sant Pere.",
-    "fuente_nombre": "Planomato Terrassa",
-    "fuente_url": "https://www.planomato.com/es/terrassa/p/hacemos-cagar-el-tio-mercado-sant-pere-terrassa",
-    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fgenerated_images%2Ftmp2y90m0pm.jpg&w=1536&q=60",
-    "imagen": "disenos/imagenes/fuente-4522cfe168bbb84328b5.jpg",
+    "fuente_url": "https://www.planomato.com/es/terrassa/p/hacemos-cagar-el-tio-can-palet-terrassa",
+    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fvenues%2Farticulos-510931_20261212_012732.jpg&w=1536&q=60",
+    "imagen": "disenos/imagenes/fuente-2d7e7fc43b5359634390.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -1082,18 +1106,6 @@
     "fuente_url": "https://cinemacatalunya.cat/esdeveniment/hora-blava-super-charlie/",
     "imagen_url": "https://cinemacatalunya.cat/wp-content/uploads/2026/12/Cartell_Super_Charlie_2024.jpg",
     "imagen": "disenos/imagenes/fuente-e713f1cf3c9416858416.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "Laboratori de mons volcànics",
-    "categoria": "Cultura/Patrimonio",
-    "fecha": "19/12/2026",
-    "lugar": "Terrassa",
-    "descripcion": "Taller para familias con niños de 4 a 8 años en el que se crean 'minimons volcànics' inspirados en los volcanes de la Garrotxa.",
-    "fuente_nombre": "Planomato Terrassa",
-    "fuente_url": "https://www.planomato.com/es/terrassa/p/laboratori-de-mons-volcanics-terrassa",
-    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2FLaboratori-de-mons-volcanics_20261205_163438.jpg&w=1536&q=60",
-    "imagen": "disenos/imagenes/fuente-d0849e196aab2627d48b.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -1169,18 +1181,6 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Ruta cinematográfica: Parc Audiovisual y Hospital del Tórax",
-    "categoria": "Cine",
-    "fecha": "19/12/2026",
-    "lugar": "Terrassa",
-    "descripcion": "Visita guiada por el Parc Audiovisual de Catalunya y el antiguo Hospital del Tórax, con acceso a platós, decorados y el Museo del Parc.",
-    "fuente_nombre": "Planomato Terrassa",
-    "fuente_url": "https://www.planomato.com/es/terrassa/p/ruta-cinematografica-parc-audiovisual-hospital-del-torax-terrassa",
-    "imagen_url": "https://www.planomato.com/_next/image?url=https%3A%2F%2Fimg.planomato.com%2Fplanimage1%2Fvenues%2FQB60029_20261205_145526.jpg&w=1536&q=60",
-    "imagen": "disenos/imagenes/fuente-ca119cbc4fedc1d09fa0.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Show de Playback especial Navidad",
     "categoria": "Música/Jazz",
     "fecha": "19/12/2026",
@@ -1194,7 +1194,7 @@
   },
   {
     "titulo": "Super Charlie",
-    "categoria": "Cultura/Patrimonio",
+    "categoria": "Cine",
     "fecha": "19/12/2026",
     "lugar": "Terrassa",
     "descripcion": "Proyección de la película infantil 'Super Charlie' en el ciclo L'Hora Blava, con adaptaciones para personas con autismo o discapacidad intelectual.",
@@ -1230,7 +1230,7 @@
   },
   {
     "titulo": "Un Quart de Banda",
-    "categoria": "Música/Jazz",
+    "categoria": "Cultura/Patrimonio",
     "fecha": "19/12/2026",
     "lugar": "Terrassa",
     "descripcion": "Concierto de la Banda de Terrassa con repertorio histórico y directores invitados para celebrar sus 25 años en el Teatre Principal.",
@@ -1254,7 +1254,7 @@
   },
   {
     "titulo": "Unity Crea",
-    "categoria": "Teatro/Danza",
+    "categoria": "Cultura/Patrimonio",
     "fecha": "19/12/2026",
     "lugar": "Terrassa",
     "descripcion": "Espectáculo de teatro y danza Unity Crea en LaFACT de Terrassa.",
@@ -1457,6 +1457,18 @@
     "imagen_origen": "fuente"
   },
   {
+    "titulo": "Sucederá esta noche",
+    "categoria": "Cultura/Patrimonio",
+    "fecha": "25/12/2026",
+    "lugar": "Cinema Catalunya",
+    "descripcion": "",
+    "fuente_nombre": "Cinema Catalunya",
+    "fuente_url": "https://cinemacatalunya.cat/esdeveniment/sucedera-esta-noche/",
+    "imagen_url": "https://cinemacatalunya.cat/wp-content/uploads/2026/12/SEN_poster-ver_digital-rgb-1-scaled-1.jpg",
+    "imagen": "disenos/imagenes/fuente-21973abd33d35ac16229.jpg",
+    "imagen_origen": "fuente"
+  },
+  {
     "titulo": "\"Dives del Jazz\": Laia Porta amb Fredi's Jazz Band",
     "categoria": "Música/Jazz",
     "fecha": "26/12/2026",
@@ -1490,6 +1502,18 @@
     "fuente_url": "https://zuritoterrassa.com/es/sala-fiestas-born-terrassa/",
     "imagen_url": "https://zuritoterrassa.com/wp-content/uploads/2026/12/sala-festes-born-terrassa-vespreig-tardeo-sant-esteve-ressopo-la-mitika_20261226-480x600.jpg",
     "imagen": "disenos/imagenes/fuente-a6d2600f2080fdc2522e.jpg",
+    "imagen_origen": "fuente"
+  },
+  {
+    "titulo": "El Vapor dels Reis. El Vapor de Prodis",
+    "categoria": "Cultura/Patrimonio",
+    "fecha": "27/12/2026",
+    "lugar": "Terrassa",
+    "descripcion": "14 a 20.30 h El Vapor dels Reis és una experiència nadalenca immersiva a El Vapor de Prodis (Terrassa) que torna aquest Nadal (27–30 de desembre de 2026 i 1–4 de gener de 2027), d’entrada gratuïta. Un recorregut teatralitzat per descobrir els oficis i preparatius dels Reis d’Orient —amb personatges com el Carboner, l’ajudant del Patge Xiu-Xiu, l’Erudit Reial i la Modista—, pensat per a públic familiar. Dates: 27, 28, 29 i 30 de desembre de 2026; 1, 2, 3 i 4 de gener de 2027 Horari: de 17:00 a 20:30 h Lloc: El Vapor de Prodis (accés per carrer del Bruc, 24, 08224 Terrassa) Preu i entrades: gratuït; les entrades s’activen a partir del divendres 18 de desembre a les 10:00 h Accessibilitat: cua ",
+    "fuente_nombre": "Visita Terrassa",
+    "fuente_url": "https://visitaterrassa.cat/agenda-event/el-vapor-dels-reis-el-vapor-de-prodis/",
+    "imagen_url": "https://visitaterrassa.cat/wp-content/uploads/2026/12/IMG_3338.jpg",
+    "imagen": "disenos/imagenes/fuente-038e84994cf41f380517.jpg",
     "imagen_origen": "fuente"
   },
   {
@@ -1613,6 +1637,18 @@
     "imagen_origen": "fuente"
   },
   {
+    "titulo": "El Vapor dels Reis. El Vapor de Prodis",
+    "categoria": "Cultura/Patrimonio",
+    "fecha": "01/01/2027",
+    "lugar": "Terrassa",
+    "descripcion": "14 a 20.30 h El Vapor dels Reis és una experiència nadalenca immersiva a El Vapor de Prodis (Terrassa) que torna aquest Nadal (27–30 de desembre de 2026 i 1–4 de gener de 2027), d’entrada gratuïta. Un recorregut teatralitzat per descobrir els oficis i preparatius dels Reis d’Orient —amb personatges com el Carboner, l’ajudant del Patge Xiu-Xiu, l’Erudit Reial i la Modista—, pensat per a públic familiar. Dates: 27, 28, 29 i 30 de desembre de 2026; 1, 2, 3 i 4 de gener de 2027 Horari: de 17:00 a 20:30 h Lloc: El Vapor de Prodis (accés per carrer del Bruc, 24, 08224 Terrassa) Preu i entrades: gratuït; les entrades s’activen a partir del divendres 18 de desembre a les 10:00 h Accessibilitat: cua ",
+    "fuente_nombre": "Visita Terrassa",
+    "fuente_url": "https://visitaterrassa.cat/agenda-event/el-vapor-dels-reis-el-vapor-de-prodis-2/",
+    "imagen_url": "https://visitaterrassa.cat/wp-content/uploads/2026/12/IMG_3338.jpg",
+    "imagen": "disenos/imagenes/fuente-038e84994cf41f380517.jpg",
+    "imagen_origen": "fuente"
+  },
+  {
     "titulo": "Festa de Cap d'Any amb TresCatorzeDj",
     "categoria": "Música/Jazz",
     "fecha": "01/01/2027",
@@ -1649,15 +1685,15 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Portes obertes al Museu de Terrassa 2026",
+    "titulo": "Portes obertes al Museu de Terrassa 2027",
     "categoria": "Cultura/Patrimonio",
     "fecha": "02/01/2027",
     "lugar": "Terrassa",
     "descripcion": "El Museu de Terrassa proposa una oferta de dies per visitar de forma gratuïta la Casa Alegre de Sagrera, el Castell Cartoixa de Vallparadís i la Seu d’Ègara. Són el primer cap de setmana de cada mes i altres jornades extraordinàries de portes obertes per celebrar actes rellevants a la ciutat i commemoracions d’interès patrimonial. Afegeix al calendari Google Calendar iCalendar Outlook 365 Outlook Live",
     "fuente_nombre": "Visita Terrassa",
     "fuente_url": "https://visitaterrassa.cat/agenda-event/portes-obertes-al-museu-de-terrassa-2026-3/",
-    "imagen_url": "https://visitaterrassa.cat/wp-content/uploads/2026/09/destacat-portes-obertes-2026-3.jpg",
-    "imagen": "disenos/imagenes/fuente-4720f40104182aaaa48a.jpg",
+    "imagen_url": "https://visitaterrassa.cat/wp-content/uploads/2026/11/destacat-web.jpg",
+    "imagen": "disenos/imagenes/fuente-371bd5ca9cfb138b18fe.jpg",
     "imagen_origen": "fuente"
   },
   {
