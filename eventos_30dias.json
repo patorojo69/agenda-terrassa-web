@@ -1,41 +1,5 @@
 [
   {
-    "titulo": "Fiesta 31 de Diciembre NOCHE DE FIN DE AÑO",
-    "categoria": "Deportes/Ocio",
-    "fecha": "31/12/2026",
-    "lugar": "Sala Born, Terrassa",
-    "descripcion": "Disfruta de la noche de FIN DE AÑO con cotillón, campanadas, obsequios, la mejor compañía, buena música y buen rollo. Sorpresas para cerrar el año, que nos harán bailar para bajar los turrones y barquillos, y quemar el cava con los mejores éxitos del año!! PD: Aforo limitado, compra YA tu entrada anticipada en el ZURITO y no te quedes sin!! El Dj nos hará bailar con todo tipo de música hasta bien entrada la madrugada, ¡no dejes que te lo cuenten!!",
-    "fuente_nombre": "Sala Born / Zurito Terrassa",
-    "fuente_url": "https://zuritoterrassa.com/es/sala-fiestas-born-terrassa/",
-    "imagen_url": "https://zuritoterrassa.com/wp-content/uploads/2025/12/Sala-festes-born-terrassa-31-desembre-nit-de-cap-dany_20251231-480x720.jpg",
-    "imagen": "disenos/imagenes/fuente-62faa024a9fd157e0a2f.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "La Vella Dixieland feat. Namina",
-    "categoria": "Música/Jazz",
-    "fecha": "31/12/2026",
-    "lugar": "Nova Jazz Cava",
-    "descripcion": "",
-    "fuente_nombre": "JazzTerrassa / Nova Jazz Cava",
-    "fuente_url": "https://www.jazzterrassa.org/ca/activitat/la-vella-dixieland-feat-namina-1",
-    "imagen_url": "https://www.jazzterrassa.org/sites/default/files/styles/homepage_slider_1920_x_900_/public/2024-06/Namina.jpg?itok=Xqgk41rx",
-    "imagen": "disenos/imagenes/fuente-d651d6587d524eb4dc37.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
-    "titulo": "WELCOME TO 2027 (Fin de Año)",
-    "categoria": "Música/Jazz",
-    "fecha": "31/12/2026",
-    "lugar": "Sala Rasa 64, Terrassa",
-    "descripcion": "(Fin de Año)",
-    "fuente_nombre": "Sala Rasa 64",
-    "fuente_url": "https://www.codetickets.com/portal/salarasa64/online/38415/105092",
-    "imagen_url": "https://salarasa64.com/wp-content/uploads/2026/11/WelcomeTo2027_v1-768x960.jpeg",
-    "imagen": "disenos/imagenes/fuente-60bb1cb9c9e89e6bbb17.jpg",
-    "imagen_origen": "fuente"
-  },
-  {
     "titulo": "Cobarde",
     "categoria": "Cultura/Patrimonio",
     "fecha": "01/01/2027",
@@ -489,15 +453,16 @@
     "imagen_origen": "fuente"
   },
   {
-    "titulo": "Compañía Nacho Duato",
+    "titulo": "Compañía Nacho Duato. LaFact",
     "categoria": "Cultura/Patrimonio",
     "fecha": "30/01/2027",
-    "lugar": "LaFACT",
-    "descripcion": "Compañía Nacho Duato Dissabte, 30 de Gener a les 20h Diumenge, 31 de Gener a les 18h Dansa Compra",
-    "fuente_nombre": "LaFACT Cultural",
-    "fuente_url": "https://www.lafactcultural.cat/programacio/compania-nacho-duato/",
-    "imagen": "disenos/imagenes/evento-3ffa87a04f63a5122111.svg",
-    "imagen_origen": "ilustracion"
+    "lugar": "Terrassa",
+    "descripcion": "30 de gener a les 21 h / 31 de gener a les 18 h Gnawa | Liberté | L’Amoroso | Na Floresta La compañía de Nacho Duato tornen a l’escenari de la Factoria Cultural de Terrassa, per presentar una selecció de quatre obres destacades del seu repertori. Una proposta que permet redescobrir la força i la vigència del seu llenguatge coreogràfic. El programa s’obre amb Gnawa , una celebració de les arrels mediterrànies que combina intensitat, sensualitat i espiritualitat a través d’un univers sonor captivador. A continuació, Liberté es converteix en una reflexió profunda sobre la llibertat i la defensa dels drets humans. Amb L’Amoroso , la dansa es desplega amb frescor i vitalitat en una atmosfera barr",
+    "fuente_nombre": "Visita Terrassa",
+    "fuente_url": "https://visitaterrassa.cat/agenda-event/compania-nacho-duato-lafact/",
+    "imagen_url": "https://visitaterrassa.cat/wp-content/uploads/2026/12/duato27-portada-1025x427-1.jpg",
+    "imagen": "disenos/imagenes/fuente-3cbddf3a6a571dd90b70.jpg",
+    "imagen_origen": "fuente"
   },
   {
     "titulo": "Los días perfectos",
@@ -521,6 +486,40 @@
     "fuente_url": "https://www.jazzterrassa.org/ca/activitat/noel-jazy-fortunes-0",
     "imagen_url": "https://www.jazzterrassa.org/sites/default/files/styles/homepage_slider_1920_x_900_/public/2026-12/Noel%26TheJazzyFortunes.jpeg?itok=FI3w2o-5",
     "imagen": "disenos/imagenes/fuente-ec2a31010d92cd4d20d0.jpg",
+    "imagen_origen": "fuente"
+  },
+  {
+    "titulo": "Compañía Nacho Duato",
+    "categoria": "Cultura/Patrimonio",
+    "fecha": "31/01/2027",
+    "lugar": "LaFACT",
+    "descripcion": "Compañía Nacho Duato Dissabte, 30 de Gener a les 20h Diumenge, 31 de Gener a les 18h Dansa Compra",
+    "fuente_nombre": "LaFACT Cultural",
+    "fuente_url": "https://www.lafactcultural.cat/programacio/compania-nacho-duato/",
+    "imagen": "disenos/imagenes/evento-9e53e64ee9bc13547175.svg",
+    "imagen_origen": "ilustracion"
+  },
+  {
+    "titulo": "Ona",
+    "categoria": "Cultura/Patrimonio",
+    "fecha": "31/01/2027",
+    "lugar": "Terrassa",
+    "descripcion": "Ona Diumenge, 31 de Gener 12h Compra entrades",
+    "fuente_nombre": "Terrassa Arts Escèniques",
+    "fuente_url": "https://terrassaartsesceniques.cat/programacio/ona/",
+    "imagen": "disenos/imagenes/evento-e450a5140764b224bdaa.svg",
+    "imagen_origen": "ilustracion"
+  },
+  {
+    "titulo": "Ona. Teatre Alegria",
+    "categoria": "Teatro/Danza",
+    "fecha": "31/01/2027",
+    "lugar": "Terrassa",
+    "descripcion": "12 h I si poguéssim veure les ones que ens envolten? Viu aquesta experiència de dansa, llum, objectes i música en directe ONA és un espectacle de dansa visual i poètica que convida a descobrir un univers de formes, sons i moviments. Dues ballarines i un violoncel·lista en directe donen vida a un espai escènic ple de llum, objectes sorprenents i transformacions. Afegeix al calendari Google Calendar iCalendar Outlook 365 Outlook Live",
+    "fuente_nombre": "Visita Terrassa",
+    "fuente_url": "https://visitaterrassa.cat/agenda-event/ona-teatre-alegria/",
+    "imagen_url": "https://visitaterrassa.cat/wp-content/uploads/2026/12/1.jpg",
+    "imagen": "disenos/imagenes/fuente-171596b3f059d1b31bf9.jpg",
     "imagen_origen": "fuente"
   }
 ]
